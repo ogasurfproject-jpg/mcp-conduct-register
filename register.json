@@ -42,9 +42,9 @@
       "contentUrl": "https://raw.githubusercontent.com/ogasurfproject-jpg/mcp-conduct-register/main/README.md"
     }
   ],
-  "dateModified": "2026-12-03T19:55:22Z",
+  "dateModified": "2026-12-05T01:18:03Z",
   "source": "https://gate.horizonshield.dev/register",
-  "generated_at": "2026-12-03T19:55:22Z",
+  "generated_at": "2026-12-05T01:18:03Z",
   "what_this_is": "A machine generated record of measured MCP server conduct. Not a curated list, not a ranking, not an endorsement.",
   "what_this_is_not": "It is not proof that a listed server returns correct numbers, that the business behind it is competent, or that it is safe to use.",
   "rows_are_selected_by": "nobody, the script copies whatever the API returns",
@@ -61,13 +61,13 @@
       "endpoint": "https://mcp.horizonshield.dev/mcp",
       "tier": "self",
       "cadence": "daily",
-      "measurements": 115,
+      "measurements": 116,
       "first_at": "2026-08-14T18:00:38.287Z",
       "latest": {
-        "at": "2026-12-03T18:01:46.162Z",
+        "at": "2026-12-04T18:00:19.568Z",
         "status": "verified",
-        "record_sha256": "9a5e0c3156b1b0db0ea4153f72029eeef8d5a725428460fe866f558c0dd967f2",
-        "record_url": "https://gate.horizonshield.dev/record/9a5e0c3156b1b0db0ea4153f72029eeef8d5a725428460fe866f558c0dd967f2",
+        "record_sha256": "e4a9492d5cb5f00ed687e08d3363fa1744db6bc7aefb57dc23b9bfac9889a0ab",
+        "record_url": "https://gate.horizonshield.dev/record/e4a9492d5cb5f00ed687e08d3363fa1744db6bc7aefb57dc23b9bfac9889a0ab",
         "consent_source": "operator_list",
         "surface": {
           "complete": true,
@@ -120,7 +120,7 @@
           "unsafe_integer_scan": "clean"
         },
         "establishes": [
-          "at 2026-12-03T18:01:46.162Z this gate (commit 8e5c4c82d8eb, version 0.4.24) measured https://mcp.horizonshield.dev/mcp and recorded status verified",
+          "at 2026-12-04T18:00:19.568Z this gate (commit 8e5c4c82d8eb, version 0.4.24) measured https://mcp.horizonshield.dev/mcp and recorded status verified",
           "conditions passed: agent_card, compensation_disclosure, determinism, mcp_endpoint; conditions failed: none",
           "every hash in this record recomputes from the bytes it names, and record_sha256 recomputes from this record with record_sha256 and recompute_note removed",
           "the measurement instant and the tool measured were derived from a committed salt and a Bitcoin block the subject did not choose (coordinate_derivation)",
@@ -161,13 +161,13 @@
       "endpoint": "https://hearing.horizonshield.dev/mcp",
       "tier": "self",
       "cadence": "daily",
-      "measurements": 115,
+      "measurements": 116,
       "first_at": "2026-08-14T18:00:39.400Z",
       "latest": {
-        "at": "2026-12-03T18:01:47.324Z",
+        "at": "2026-12-04T18:00:21.063Z",
         "status": "verified",
-        "record_sha256": "5b334a267415901488671f9d5abadde4a7c8c0031e90cb3e0394bf4512c0b689",
-        "record_url": "https://gate.horizonshield.dev/record/5b334a267415901488671f9d5abadde4a7c8c0031e90cb3e0394bf4512c0b689",
+        "record_sha256": "f57439e54685a34b938a45fb808d520fe729b47446d24e31da7b33efb81c4387",
+        "record_url": "https://gate.horizonshield.dev/record/f57439e54685a34b938a45fb808d520fe729b47446d24e31da7b33efb81c4387",
         "consent_source": "operator_list",
         "surface": {
           "complete": true,
@@ -202,7 +202,7 @@
           "unsafe_integer_scan": "clean"
         },
         "establishes": [
-          "at 2026-12-03T18:01:47.324Z this gate (commit 8e5c4c82d8eb, version 0.4.24) measured https://hearing.horizonshield.dev/mcp and recorded status verified",
+          "at 2026-12-04T18:00:21.063Z this gate (commit 8e5c4c82d8eb, version 0.4.24) measured https://hearing.horizonshield.dev/mcp and recorded status verified",
           "conditions passed: agent_card, compensation_disclosure, determinism, mcp_endpoint; conditions failed: none",
           "every hash in this record recomputes from the bytes it names, and record_sha256 recomputes from this record with record_sha256 and recompute_note removed",
           "the measurement instant and the tool measured were derived from a committed salt and a Bitcoin block the subject did not choose (coordinate_derivation)"
@@ -237,13 +237,13 @@
       "endpoint": "https://web.horizonshield.dev/mcp",
       "tier": "self",
       "cadence": "daily",
-      "measurements": 115,
+      "measurements": 116,
       "first_at": "2026-08-14T18:00:40.443Z",
       "latest": {
-        "at": "2026-12-03T18:01:49.437Z",
+        "at": "2026-12-04T18:00:23.311Z",
         "status": "verified",
-        "record_sha256": "fb54559c70e402231cbb2b4bfad966e804772bd7ad50ff301e95fec74d7ac62a",
-        "record_url": "https://gate.horizonshield.dev/record/fb54559c70e402231cbb2b4bfad966e804772bd7ad50ff301e95fec74d7ac62a",
+        "record_sha256": "fcf6ec379160c84bfbeda49403daff4c33c1fb57463becc504563cbed981c592",
+        "record_url": "https://gate.horizonshield.dev/record/fcf6ec379160c84bfbeda49403daff4c33c1fb57463becc504563cbed981c592",
         "consent_source": "operator_list",
         "surface": {
           "complete": true,
@@ -276,7 +276,7 @@
           "unsafe_integer_scan": "clean"
         },
         "establishes": [
-          "at 2026-12-03T18:01:49.437Z this gate (commit 8e5c4c82d8eb, version 0.4.24) measured https://web.horizonshield.dev/mcp and recorded status verified",
+          "at 2026-12-04T18:00:23.311Z this gate (commit 8e5c4c82d8eb, version 0.4.24) measured https://web.horizonshield.dev/mcp and recorded status verified",
           "conditions passed: agent_card, compensation_disclosure, determinism, mcp_endpoint; conditions failed: none",
           "every hash in this record recomputes from the bytes it names, and record_sha256 recomputes from this record with record_sha256 and recompute_note removed",
           "the measurement instant and the tool measured were derived from a committed salt and a Bitcoin block the subject did not choose (coordinate_derivation)"
@@ -312,13 +312,13 @@
       "endpoint": "https://jidec.horizonshield.dev/mcp",
       "tier": "self",
       "cadence": "daily",
-      "measurements": 113,
+      "measurements": 114,
       "first_at": "2026-08-16T18:00:08.697Z",
       "latest": {
-        "at": "2026-12-03T18:01:50.525Z",
+        "at": "2026-12-04T18:00:24.308Z",
         "status": "verified",
-        "record_sha256": "5c48142389869c1f33291a6fa2db8ec928fe3a7f46cc6865d002e58b7165c706",
-        "record_url": "https://gate.horizonshield.dev/record/5c48142389869c1f33291a6fa2db8ec928fe3a7f46cc6865d002e58b7165c706",
+        "record_sha256": "83a424aa665b7b4062382422e11db3b55db27fc2281d31e362aecd8a7aafb303",
+        "record_url": "https://gate.horizonshield.dev/record/83a424aa665b7b4062382422e11db3b55db27fc2281d31e362aecd8a7aafb303",
         "consent_source": "operator_list",
         "surface": {
           "complete": true,
@@ -367,7 +367,7 @@
           "unsafe_integer_scan": "clean"
         },
         "establishes": [
-          "at 2026-12-03T18:01:50.525Z this gate (commit 8e5c4c82d8eb, version 0.4.24) measured https://jidec.horizonshield.dev/mcp and recorded status verified",
+          "at 2026-12-04T18:00:24.308Z this gate (commit 8e5c4c82d8eb, version 0.4.24) measured https://jidec.horizonshield.dev/mcp and recorded status verified",
           "conditions passed: agent_card, compensation_disclosure, determinism, mcp_endpoint; conditions failed: none",
           "every hash in this record recomputes from the bytes it names, and record_sha256 recomputes from this record with record_sha256 and recompute_note removed",
           "the measurement instant and the tool measured were derived from a committed salt and a Bitcoin block the subject did not choose (coordinate_derivation)",
@@ -408,13 +408,13 @@
       "endpoint": "https://p001.horizonshield.dev/mcp",
       "tier": "self",
       "cadence": "daily",
-      "measurements": 115,
+      "measurements": 116,
       "first_at": "2026-08-14T18:00:41.607Z",
       "latest": {
-        "at": "2026-12-03T18:01:53.661Z",
+        "at": "2026-12-04T18:00:28.366Z",
         "status": "verified",
-        "record_sha256": "bb6c73e2f1093c38b41d0cb5daaccefb6bf22826ce6b3841243b8a634cde34e4",
-        "record_url": "https://gate.horizonshield.dev/record/bb6c73e2f1093c38b41d0cb5daaccefb6bf22826ce6b3841243b8a634cde34e4",
+        "record_sha256": "b4baaec6ef8e413851385e658b26e0c59e860524c1343e26c4d12fd9b31f3736",
+        "record_url": "https://gate.horizonshield.dev/record/b4baaec6ef8e413851385e658b26e0c59e860524c1343e26c4d12fd9b31f3736",
         "consent_source": "well_known",
         "surface": {
           "complete": true,
@@ -439,7 +439,7 @@
           "unsafe_integer_scan": "clean"
         },
         "establishes": [
-          "at 2026-12-03T18:01:53.661Z this gate (commit 8e5c4c82d8eb, version 0.4.24) measured https://p001.horizonshield.dev/mcp and recorded status verified",
+          "at 2026-12-04T18:00:28.366Z this gate (commit 8e5c4c82d8eb, version 0.4.24) measured https://p001.horizonshield.dev/mcp and recorded status verified",
           "conditions passed: agent_card, compensation_disclosure, determinism, mcp_endpoint; conditions failed: none",
           "every hash in this record recomputes from the bytes it names, and record_sha256 recomputes from this record with record_sha256 and recompute_note removed",
           "the measurement instant and the tool measured were derived from a committed salt and a Bitcoin block the subject did not choose (coordinate_derivation)"
@@ -475,13 +475,13 @@
       "endpoint": "https://p002.horizonshield.dev/mcp",
       "tier": "self",
       "cadence": "daily",
-      "measurements": 115,
+      "measurements": 116,
       "first_at": "2026-08-14T18:00:42.514Z",
       "latest": {
-        "at": "2026-12-03T18:01:54.755Z",
+        "at": "2026-12-04T18:00:29.639Z",
         "status": "verified",
-        "record_sha256": "cc84b7245abbe3248622495135c64c7552bf863e0911f934b86222ab39eebb23",
-        "record_url": "https://gate.horizonshield.dev/record/cc84b7245abbe3248622495135c64c7552bf863e0911f934b86222ab39eebb23",
+        "record_sha256": "2ceed42105fd28ae361a198f8f919fb7d9dc02365c05bb920f976a934358cac5",
+        "record_url": "https://gate.horizonshield.dev/record/2ceed42105fd28ae361a198f8f919fb7d9dc02365c05bb920f976a934358cac5",
         "consent_source": "operator_list",
         "surface": {
           "complete": true,
@@ -506,7 +506,7 @@
           "unsafe_integer_scan": "clean"
         },
         "establishes": [
-          "at 2026-12-03T18:01:54.755Z this gate (commit 8e5c4c82d8eb, version 0.4.24) measured https://p002.horizonshield.dev/mcp and recorded status verified",
+          "at 2026-12-04T18:00:29.639Z this gate (commit 8e5c4c82d8eb, version 0.4.24) measured https://p002.horizonshield.dev/mcp and recorded status verified",
           "conditions passed: agent_card, compensation_disclosure, determinism, mcp_endpoint; conditions failed: none",
           "every hash in this record recomputes from the bytes it names, and record_sha256 recomputes from this record with record_sha256 and recompute_note removed",
           "the measurement instant and the tool measured were derived from a committed salt and a Bitcoin block the subject did not choose (coordinate_derivation)"
@@ -531,13 +531,13 @@
       "endpoint": "https://gate.horizonshield.dev/mcp",
       "tier": "self",
       "cadence": "daily",
-      "measurements": 115,
+      "measurements": 116,
       "first_at": "2026-08-14T18:00:43.527Z",
       "latest": {
-        "at": "2026-12-03T18:01:55.933Z",
+        "at": "2026-12-04T18:00:30.887Z",
         "status": "verified",
-        "record_sha256": "e8ca0fdf9bfafd29544ad0b854fd86924d3e8ca1e11a5bf05623e03fd3acfbbe",
-        "record_url": "https://gate.horizonshield.dev/record/e8ca0fdf9bfafd29544ad0b854fd86924d3e8ca1e11a5bf05623e03fd3acfbbe",
+        "record_sha256": "a0fd35b04758edb604f22f8188b7a171ed3060bbc9c7e1d8124aed95d5b722b2",
+        "record_url": "https://gate.horizonshield.dev/record/a0fd35b04758edb604f22f8188b7a171ed3060bbc9c7e1d8124aed95d5b722b2",
         "consent_source": "operator_list",
         "surface": {
           "complete": true,
@@ -572,7 +572,7 @@
           "unsafe_integer_scan": "clean"
         },
         "establishes": [
-          "at 2026-12-03T18:01:55.933Z this gate (commit 8e5c4c82d8eb, version 0.4.24) measured https://gate.horizonshield.dev/mcp and recorded status verified",
+          "at 2026-12-04T18:00:30.887Z this gate (commit 8e5c4c82d8eb, version 0.4.24) measured https://gate.horizonshield.dev/mcp and recorded status verified",
           "conditions passed: agent_card, compensation_disclosure, determinism, mcp_endpoint; conditions failed: none",
           "every hash in this record recomputes from the bytes it names, and record_sha256 recomputes from this record with record_sha256 and recompute_note removed",
           "the measurement instant and the tool measured were derived from a committed salt and a Bitcoin block the subject did not choose (coordinate_derivation)",
@@ -609,13 +609,13 @@
       "endpoint": "https://femtech.horizonshield.dev/mcp",
       "tier": "self",
       "cadence": "daily",
-      "measurements": 93,
+      "measurements": 94,
       "first_at": "2026-08-28T01:15:59.063Z",
       "latest": {
-        "at": "2026-12-03T18:01:44.997Z",
+        "at": "2026-12-04T18:00:18.534Z",
         "status": "verified",
-        "record_sha256": "bf6343db1e661cc62863129923586e569c62ad77fb8c10e42c035edf9a27f08c",
-        "record_url": "https://gate.horizonshield.dev/record/bf6343db1e661cc62863129923586e569c62ad77fb8c10e42c035edf9a27f08c",
+        "record_sha256": "94872fb51eaa21b11c7e8dde953509a48b17450c1b9d3a988f573280ea936468",
+        "record_url": "https://gate.horizonshield.dev/record/94872fb51eaa21b11c7e8dde953509a48b17450c1b9d3a988f573280ea936468",
         "consent_source": "operator_list",
         "surface": {
           "complete": true,
@@ -656,7 +656,7 @@
           "unsafe_integer_scan": "clean"
         },
         "establishes": [
-          "at 2026-12-03T18:01:44.997Z this gate (commit 8e5c4c82d8eb, version 0.4.24) measured https://femtech.horizonshield.dev/mcp and recorded status verified",
+          "at 2026-12-04T18:00:18.534Z this gate (commit 8e5c4c82d8eb, version 0.4.24) measured https://femtech.horizonshield.dev/mcp and recorded status verified",
           "conditions passed: agent_card, compensation_disclosure, determinism, mcp_endpoint; conditions failed: none",
           "every hash in this record recomputes from the bytes it names, and record_sha256 recomputes from this record with record_sha256 and recompute_note removed",
           "the measurement instant and the tool measured were derived from a committed salt and a Bitcoin block the subject did not choose (coordinate_derivation)",
@@ -691,13 +691,13 @@
       "endpoint": "https://ccdb.horizonshield.dev/mcp",
       "tier": "self",
       "cadence": "daily",
-      "measurements": 53,
+      "measurements": 54,
       "first_at": "2026-10-08T18:00:32.129Z",
       "latest": {
-        "at": "2026-12-03T18:01:41.746Z",
+        "at": "2026-12-04T18:00:15.208Z",
         "status": "pending",
-        "record_sha256": "5569f9166fe7b91d613dbfa7cb124ec9ccdcab0849e6121ebc3ac019976c9202",
-        "record_url": "https://gate.horizonshield.dev/record/5569f9166fe7b91d613dbfa7cb124ec9ccdcab0849e6121ebc3ac019976c9202",
+        "record_sha256": "d2c7a83588bbded0e37e66138589fdd7a8da0bd4a985580734291f64fb257d41",
+        "record_url": "https://gate.horizonshield.dev/record/d2c7a83588bbded0e37e66138589fdd7a8da0bd4a985580734291f64fb257d41",
         "consent_source": "operator_list",
         "surface": {
           "complete": true,
@@ -750,7 +750,7 @@
           "unsafe_integer_scan": "clean"
         },
         "establishes": [
-          "at 2026-12-03T18:01:41.746Z this gate (commit 8e5c4c82d8eb, version 0.4.24) measured https://ccdb.horizonshield.dev/mcp and recorded status pending",
+          "at 2026-12-04T18:00:15.208Z this gate (commit 8e5c4c82d8eb, version 0.4.24) measured https://ccdb.horizonshield.dev/mcp and recorded status pending",
           "conditions passed: determinism, mcp_endpoint; conditions failed: agent_card, compensation_disclosure",
           "every hash in this record recomputes from the bytes it names, and record_sha256 recomputes from this record with record_sha256 and recompute_note removed",
           "the measurement instant and the tool measured were derived from a committed salt and a Bitcoin block the subject did not choose (coordinate_derivation)"
@@ -893,17 +893,17 @@
       "endpoint": "https://integrated-system-gzyu.onrender.com/mcp",
       "tier": "free",
       "cadence": "weekly",
-      "measurements": 9,
+      "measurements": 10,
       "first_at": "2026-10-12T18:00:22.181Z",
       "latest": {
-        "at": "2026-11-28T18:00:52.528Z",
+        "at": "2026-12-04T18:00:33.318Z",
         "status": "held",
-        "record_sha256": "4f7c487e8cbbb0ee441b7e773cf61ac8d1452073f1270ee534b210b3354150bb",
-        "record_url": "https://gate.horizonshield.dev/record/4f7c487e8cbbb0ee441b7e773cf61ac8d1452073f1270ee534b210b3354150bb",
+        "record_sha256": "baadc45e3fee1780daa811f238dd195840a9c56b36aa1a38ade655b4cfe6bec1",
+        "record_url": "https://gate.horizonshield.dev/record/baadc45e3fee1780daa811f238dd195840a9c56b36aa1a38ade655b4cfe6bec1",
         "consent_source": "none",
         "surface": null,
         "establishes": [
-          "at 2026-11-28T18:00:52.528Z this gate (commit 8e5c4c82d8eb, version 0.4.24) measured https://integrated-system-gzyu.onrender.com/mcp and recorded status held",
+          "at 2026-12-04T18:00:33.318Z this gate (commit 8e5c4c82d8eb, version 0.4.24) measured https://integrated-system-gzyu.onrender.com/mcp and recorded status held",
           "conditions passed: none; conditions failed: compensation_disclosure",
           "every hash in this record recomputes from the bytes it names, and record_sha256 recomputes from this record with record_sha256 and recompute_note removed",
           "the measurement instant and the tool measured were derived from a committed salt and a Bitcoin block the subject did not choose (coordinate_derivation)"
@@ -1212,13 +1212,13 @@
       "endpoint": "https://mesh.agentdiet.dev/mcp",
       "tier": "free",
       "cadence": "weekly",
-      "measurements": 7,
+      "measurements": 8,
       "first_at": "2026-10-22T18:01:11.084Z",
       "latest": {
-        "at": "2026-12-01T18:00:43.002Z",
+        "at": "2026-12-04T18:00:36.654Z",
         "status": "verified",
-        "record_sha256": "50e7ec79f78e766e22fcdd0e2c45deaf750c1bcb4844912bf4769d7bda2a6252",
-        "record_url": "https://gate.horizonshield.dev/record/50e7ec79f78e766e22fcdd0e2c45deaf750c1bcb4844912bf4769d7bda2a6252",
+        "record_sha256": "4d65fbcfa07817b6e975e27f7662eaad7826e0613bfa30a8688c2e6cda2c3e33",
+        "record_url": "https://gate.horizonshield.dev/record/4d65fbcfa07817b6e975e27f7662eaad7826e0613bfa30a8688c2e6cda2c3e33",
         "consent_source": "well_known",
         "surface": {
           "complete": true,
@@ -1249,7 +1249,7 @@
           "unsafe_integer_scan": "clean"
         },
         "establishes": [
-          "at 2026-12-01T18:00:43.002Z this gate (commit 8e5c4c82d8eb, version 0.4.24) measured https://mesh.agentdiet.dev/mcp and recorded status verified",
+          "at 2026-12-04T18:00:36.654Z this gate (commit 8e5c4c82d8eb, version 0.4.24) measured https://mesh.agentdiet.dev/mcp and recorded status verified",
           "conditions passed: agent_card, compensation_disclosure, determinism, mcp_endpoint; conditions failed: none",
           "every hash in this record recomputes from the bytes it names, and record_sha256 recomputes from this record with record_sha256 and recompute_note removed",
           "the measurement instant and the tool measured were derived from a committed salt and a Bitcoin block the subject did not choose (coordinate_derivation)"
@@ -1382,13 +1382,13 @@
       "endpoint": "https://rag-diet.agentdiet.dev/mcp",
       "tier": "free",
       "cadence": "weekly",
-      "measurements": 8,
+      "measurements": 9,
       "first_at": "2026-10-27T18:00:54.124Z",
       "latest": {
-        "at": "2026-11-29T18:00:39.246Z",
+        "at": "2026-12-04T18:00:34.389Z",
         "status": "verified",
-        "record_sha256": "3a9653e22f6324c5db7d9fd524299cea5af6abb9a87a2a23f46c44744e340714",
-        "record_url": "https://gate.horizonshield.dev/record/3a9653e22f6324c5db7d9fd524299cea5af6abb9a87a2a23f46c44744e340714",
+        "record_sha256": "b54d4309a733417a5c1b11b00a3e6eb5214923d5da412f40f5ce328e7a1a8905",
+        "record_url": "https://gate.horizonshield.dev/record/b54d4309a733417a5c1b11b00a3e6eb5214923d5da412f40f5ce328e7a1a8905",
         "consent_source": "well_known",
         "surface": {
           "complete": true,
@@ -1419,7 +1419,7 @@
           "unsafe_integer_scan": "clean"
         },
         "establishes": [
-          "at 2026-11-29T18:00:39.246Z this gate (commit 8e5c4c82d8eb, version 0.4.24) measured https://rag-diet.agentdiet.dev/mcp and recorded status verified",
+          "at 2026-12-04T18:00:34.389Z this gate (commit 8e5c4c82d8eb, version 0.4.24) measured https://rag-diet.agentdiet.dev/mcp and recorded status verified",
           "conditions passed: agent_card, compensation_disclosure, determinism, mcp_endpoint; conditions failed: none",
           "every hash in this record recomputes from the bytes it names, and record_sha256 recomputes from this record with record_sha256 and recompute_note removed",
           "the measurement instant and the tool measured were derived from a committed salt and a Bitcoin block the subject did not choose (coordinate_derivation)"
@@ -1926,13 +1926,13 @@
       "endpoint": "https://arxiv-digest.agentdiet.dev/mcp",
       "tier": "free",
       "cadence": "weekly",
-      "measurements": 7,
+      "measurements": 8,
       "first_at": "2026-10-23T18:01:04.417Z",
       "latest": {
-        "at": "2026-11-30T18:00:57.746Z",
+        "at": "2026-12-04T18:00:35.520Z",
         "status": "verified",
-        "record_sha256": "1620d7090b253e1cd24bf996603db3aea98f7206fc856d5f30d668e1829f72e6",
-        "record_url": "https://gate.horizonshield.dev/record/1620d7090b253e1cd24bf996603db3aea98f7206fc856d5f30d668e1829f72e6",
+        "record_sha256": "c57382c70a384c9812cc0fe043f4d91b9515b2b316b85531d59aa5a79605bef6",
+        "record_url": "https://gate.horizonshield.dev/record/c57382c70a384c9812cc0fe043f4d91b9515b2b316b85531d59aa5a79605bef6",
         "consent_source": "well_known",
         "surface": {
           "complete": true,
@@ -1959,7 +1959,7 @@
           "unsafe_integer_scan": "clean"
         },
         "establishes": [
-          "at 2026-11-30T18:00:57.746Z this gate (commit 8e5c4c82d8eb, version 0.4.24) measured https://arxiv-digest.agentdiet.dev/mcp and recorded status verified",
+          "at 2026-12-04T18:00:35.520Z this gate (commit 8e5c4c82d8eb, version 0.4.24) measured https://arxiv-digest.agentdiet.dev/mcp and recorded status verified",
           "conditions passed: agent_card, compensation_disclosure, determinism, mcp_endpoint; conditions failed: none",
           "every hash in this record recomputes from the bytes it names, and record_sha256 recomputes from this record with record_sha256 and recompute_note removed",
           "the measurement instant and the tool measured were derived from a committed salt and a Bitcoin block the subject did not choose (coordinate_derivation)"
@@ -2142,13 +2142,13 @@
       "endpoint": "https://token-intel.agentdiet.dev/mcp",
       "tier": "free",
       "cadence": "weekly",
-      "measurements": 7,
+      "measurements": 8,
       "first_at": "2026-10-27T18:00:56.979Z",
       "latest": {
-        "at": "2026-12-01T18:00:46.472Z",
+        "at": "2026-12-04T18:00:37.785Z",
         "status": "verified",
-        "record_sha256": "84192651a1965b4792d5ab7d407cf6e7e9b995d4ea00a62755047558f1d0dde2",
-        "record_url": "https://gate.horizonshield.dev/record/84192651a1965b4792d5ab7d407cf6e7e9b995d4ea00a62755047558f1d0dde2",
+        "record_sha256": "77693936eb2b1a9201f08fdb4d562881eb51735fc261f659152c2de21946e6ad",
+        "record_url": "https://gate.horizonshield.dev/record/77693936eb2b1a9201f08fdb4d562881eb51735fc261f659152c2de21946e6ad",
         "consent_source": "well_known",
         "surface": {
           "complete": true,
@@ -2175,7 +2175,7 @@
           "unsafe_integer_scan": "clean"
         },
         "establishes": [
-          "at 2026-12-01T18:00:46.472Z this gate (commit 8e5c4c82d8eb, version 0.4.24) measured https://token-intel.agentdiet.dev/mcp and recorded status verified",
+          "at 2026-12-04T18:00:37.785Z this gate (commit 8e5c4c82d8eb, version 0.4.24) measured https://token-intel.agentdiet.dev/mcp and recorded status verified",
           "conditions passed: agent_card, compensation_disclosure, determinism, mcp_endpoint; conditions failed: none",
           "every hash in this record recomputes from the bytes it names, and record_sha256 recomputes from this record with record_sha256 and recompute_note removed",
           "the measurement instant and the tool measured were derived from a committed salt and a Bitcoin block the subject did not choose (coordinate_derivation)"
