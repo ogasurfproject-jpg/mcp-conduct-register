@@ -665,6 +665,101 @@
         "that the operator published this card: it carried no signature, so these bytes are attributable to this gate's observation alone and the operator can repudiate them (an unsigned card is permitted and is not a failure)"
       ],
       "record_url": "https://gate.horizonshield.dev/record/ba28a6b143c695b7726e67d2f901de44cbe4d24f692452627fddf51385e7fa5b"
+    },
+    {
+      "at": "2026-12-09T18:00:38.621Z",
+      "status": "verified",
+      "reachable": true,
+      "record_sha256": "e69982cc9f123c79832639c5208f404a2f16eb53f095be6501a5112a4c2ee960",
+      "consent_source": "well_known",
+      "conditions": {
+        "mcp_endpoint": {
+          "pass": true,
+          "measured": true,
+          "transport": false,
+          "reason": "MCP endpoint responds to initialize and tools/list"
+        },
+        "agent_card": {
+          "pass": true,
+          "measured": true,
+          "transport": false,
+          "reason": "agent-card published and well-formed"
+        },
+        "compensation_disclosure": {
+          "pass": true,
+          "measured": true,
+          "transport": false,
+          "reason": "compensation structure declared"
+        },
+        "determinism": {
+          "pass": true,
+          "measured": true,
+          "transport": false,
+          "reason": "identical input returned identical output across 2 runs"
+        }
+      },
+      "surface": {
+        "complete": true,
+        "pages_followed": 1,
+        "names_hash": "46d20c9e496615ee",
+        "manifest_hash": "2152dea930fba952",
+        "server_info_hash": "640ebcb580943d17",
+        "tool_hashes": {
+          "get_agent_wallet_status": "7c144751059249fd",
+          "get_polymarket_prediction_odds": "bbf4a08d9ff03914"
+        },
+        "extras_covers": [
+          "annotations",
+          "_meta",
+          "outputSchema",
+          "title"
+        ],
+        "extras_manifest_hash": "51b306ff600f9a46",
+        "extras_hashes": {
+          "get_agent_wallet_status": "07e6d35b72baf8e1",
+          "get_polymarket_prediction_odds": "b79cdbd6538d6dea"
+        },
+        "canonicalization": "rfc8785-jcs",
+        "unsafe_integer_scan": "clean"
+      },
+      "absence_vs_failure": {
+        "measured": true,
+        "tools_measured": 2,
+        "discriminating": 0,
+        "cannot_distinguish_pct": 100
+      },
+      "fingerprint": "verified|agent_card=1,compensation_disclosure=1,determinism=1,mcp_endpoint=1",
+      "coordinate_derivation": {
+        "derived": true,
+        "window_id": "w2970",
+        "salt_commitment": "d0862c14005b1d3b7a156701433b5a28013d4c70c5d3c5c8befff0fc4d734100",
+        "salt_created_at": "2026-11-26T18:00:07.921Z",
+        "beacon": {
+          "height": 978647,
+          "block_hash": "00000000000000000001e96f70d932bdc9b850acc9a6dd666570e1a12a1a9949",
+          "block_time": "2026-12-03T16:49:32.000Z"
+        },
+        "day_in_window": 6,
+        "tool_set_sha256": "07661d01efcc1750a3a0ca10bd282b02b28f2d0c46b2bcc96949049c20ff8ac0",
+        "tool_count": 2,
+        "fallback": null,
+        "reason_code": null,
+        "why": null
+      },
+      "establishes": [
+        "at 2026-12-09T18:00:38.621Z this gate (commit 8e5c4c82d8eb, version 0.4.24) measured https://polymarket-odds.agentdiet.dev/mcp and recorded status verified",
+        "conditions passed: agent_card, compensation_disclosure, determinism, mcp_endpoint; conditions failed: none",
+        "every hash in this record recomputes from the bytes it names, and record_sha256 recomputes from this record with record_sha256 and recompute_note removed",
+        "the measurement instant and the tool measured were derived from a committed salt and a Bitcoin block the subject did not choose (coordinate_derivation)"
+      ],
+      "does_not_establish": [
+        "correctness of any price, figure or answer the server returns",
+        "truth of the compensation declaration; only its presence and shape are measured",
+        "quality, competence or fitness of the operator or the service",
+        "behaviour at instants not measured or from vantages this gate did not use",
+        "that the operator published this card: it carried no signature, so these bytes are attributable to this gate's observation alone and the operator can repudiate them (an unsigned card is permitted and is not a failure)"
+      ],
+      "record_url": "https://gate.horizonshield.dev/record/e69982cc9f123c79832639c5208f404a2f16eb53f095be6501a5112a4c2ee960"
     }
   ],
   "archive": {
@@ -672,7 +767,7 @@
     "source": "https://gate.horizonshield.dev/history?endpoint=https%3A%2F%2Fpolymarket-odds.agentdiet.dev%2Fmcp",
     "rule": "append-only union of every export seen, keyed by record_sha256; nothing is removed",
     "gate_retention_at_last_fetch": 400,
-    "last_fetch_at": "2026-12-01T08:42:07Z",
-    "count": 7
+    "last_fetch_at": "2026-12-10T07:52:42Z",
+    "count": 8
   }
 }
