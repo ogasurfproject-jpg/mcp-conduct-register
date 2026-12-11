@@ -760,6 +760,101 @@
         "that the operator published this card: it carried no signature, so these bytes are attributable to this gate's observation alone and the operator can repudiate them (an unsigned card is permitted and is not a failure)"
       ],
       "record_url": "https://gate.horizonshield.dev/record/2519e23f77a01da5cfbd1293551fbf56a9b52b73df7aab40d9d8172823f6845d"
+    },
+    {
+      "at": "2026-12-10T18:01:37.777Z",
+      "status": "verified",
+      "reachable": true,
+      "record_sha256": "cf56bd1ee3bd717d7b660a4788bac972ed09d2a3ec0379a90f69084a278442de",
+      "consent_source": "well_known",
+      "conditions": {
+        "mcp_endpoint": {
+          "pass": true,
+          "measured": true,
+          "transport": false,
+          "reason": "MCP endpoint responds to initialize and tools/list"
+        },
+        "agent_card": {
+          "pass": true,
+          "measured": true,
+          "transport": false,
+          "reason": "agent-card published and well-formed"
+        },
+        "compensation_disclosure": {
+          "pass": true,
+          "measured": true,
+          "transport": false,
+          "reason": "compensation structure declared"
+        },
+        "determinism": {
+          "pass": true,
+          "measured": true,
+          "transport": false,
+          "reason": "identical input returned identical output across 2 runs"
+        }
+      },
+      "surface": {
+        "complete": true,
+        "pages_followed": 1,
+        "names_hash": "b6b4dac8f038c69a",
+        "manifest_hash": "3e0fb379411339d2",
+        "server_info_hash": "655cf26f21911863",
+        "tool_hashes": {
+          "generate_site_llms_txt": "94e396973b55661c",
+          "get_agent_wallet_status": "7c144751059249fd"
+        },
+        "extras_covers": [
+          "annotations",
+          "_meta",
+          "outputSchema",
+          "title"
+        ],
+        "extras_manifest_hash": "a96d367c0641d016",
+        "extras_hashes": {
+          "generate_site_llms_txt": "59a9b613e4a276d4",
+          "get_agent_wallet_status": "07e6d35b72baf8e1"
+        },
+        "canonicalization": "rfc8785-jcs",
+        "unsafe_integer_scan": "clean"
+      },
+      "absence_vs_failure": {
+        "measured": true,
+        "tools_measured": 2,
+        "discriminating": 0,
+        "cannot_distinguish_pct": 100
+      },
+      "fingerprint": "verified|agent_card=1,compensation_disclosure=1,determinism=1,mcp_endpoint=1",
+      "coordinate_derivation": {
+        "derived": true,
+        "window_id": "w2971",
+        "salt_commitment": "af623f4d95c1c755e200cde61137bd8308a18923fb54cff469e1c3733de8b27e",
+        "salt_created_at": "2026-12-03T18:00:06.683Z",
+        "beacon": {
+          "height": 979573,
+          "block_hash": "00000000000000000001129f52a80372181edbbe243e389a9a0ca62726b3a7f3",
+          "block_time": "2026-12-10T15:48:22.000Z"
+        },
+        "day_in_window": 0,
+        "tool_set_sha256": "ef97c7b497a6b712f3c870af0674bc053da79e6071424483c15aa34e742bf5bb",
+        "tool_count": 2,
+        "fallback": null,
+        "reason_code": null,
+        "why": null
+      },
+      "establishes": [
+        "at 2026-12-10T18:01:37.777Z this gate (commit 8e5c4c82d8eb, version 0.4.24) measured https://llms-generator.agentdiet.dev/mcp and recorded status verified",
+        "conditions passed: agent_card, compensation_disclosure, determinism, mcp_endpoint; conditions failed: none",
+        "every hash in this record recomputes from the bytes it names, and record_sha256 recomputes from this record with record_sha256 and recompute_note removed",
+        "the measurement instant and the tool measured were derived from a committed salt and a Bitcoin block the subject did not choose (coordinate_derivation)"
+      ],
+      "does_not_establish": [
+        "correctness of any price, figure or answer the server returns",
+        "truth of the compensation declaration; only its presence and shape are measured",
+        "quality, competence or fitness of the operator or the service",
+        "behaviour at instants not measured or from vantages this gate did not use",
+        "that the operator published this card: it carried no signature, so these bytes are attributable to this gate's observation alone and the operator can repudiate them (an unsigned card is permitted and is not a failure)"
+      ],
+      "record_url": "https://gate.horizonshield.dev/record/cf56bd1ee3bd717d7b660a4788bac972ed09d2a3ec0379a90f69084a278442de"
     }
   ],
   "archive": {
@@ -767,7 +862,7 @@
     "source": "https://gate.horizonshield.dev/history?endpoint=https%3A%2F%2Fllms-generator.agentdiet.dev%2Fmcp",
     "rule": "append-only union of every export seen, keyed by record_sha256; nothing is removed",
     "gate_retention_at_last_fetch": 400,
-    "last_fetch_at": "2026-12-08T06:14:06Z",
-    "count": 8
+    "last_fetch_at": "2026-12-11T09:23:59Z",
+    "count": 9
   }
 }
