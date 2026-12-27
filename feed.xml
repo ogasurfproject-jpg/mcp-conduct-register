@@ -5,71 +5,71 @@
 <link href="https://github.com/ogasurfproject-jpg/mcp-conduct-register" rel="alternate"/>
 <link href="https://raw.githubusercontent.com/ogasurfproject-jpg/mcp-conduct-register/main/feed.xml" rel="self"/>
 <id>https://github.com/ogasurfproject-jpg/mcp-conduct-register#feed</id>
-<updated>2026-12-26T22:21:19Z</updated>
+<updated>2026-12-27T22:36:56Z</updated>
 <author><name>The HORIZONs Co., Ltd.</name><uri>https://shield.the-horizons-innovation.com/</uri></author>
 <generator>hs-verify-gate 8e5c4c82d8eb</generator>
 <entry>
 <title>KIRA fair price audit (the flagship MCP server): verified</title>
 <link href="https://gate.horizonshield.dev/history?endpoint=https%3A%2F%2Fmcp.horizonshield.dev%2Fmcp" rel="alternate"/>
 <id>https://mcp.horizonshield.dev/mcp</id>
-<updated>2026-12-26T18:00:20.224Z</updated>
-<summary>Verdict: verified. Public measurements: 138. record_sha256 32c97f18802bde1d143e7b970c3e06f5d88f3bc2da35c75a47c57e058a8dc27e, recomputable from the published bytes. Listing is not endorsement. A passing verdict means the measured conditions passed on that date, from the vantage that measured them.</summary>
+<updated>2026-12-27T18:00:25.104Z</updated>
+<summary>Verdict: verified. Public measurements: 139. record_sha256 ddbf867d286763fbb08be57e0a9a1981c73604789861f19857d0c91f45a98a6a, recomputable from the published bytes. Listing is not endorsement. A passing verdict means the measured conditions passed on that date, from the vantage that measured them.</summary>
 </entry>
 <entry>
 <title>YAKUMO verified contractor directory: verified</title>
 <link href="https://gate.horizonshield.dev/history?endpoint=https%3A%2F%2Fhearing.horizonshield.dev%2Fmcp" rel="alternate"/>
 <id>https://hearing.horizonshield.dev/mcp</id>
-<updated>2026-12-26T18:00:20.786Z</updated>
-<summary>Verdict: verified. Public measurements: 138. record_sha256 264c13a04d500e0041763ccefb5f5f541ebbf37298bc7829d6dace48e72c76b2, recomputable from the published bytes. Listing is not endorsement. A passing verdict means the measured conditions passed on that date, from the vantage that measured them.</summary>
+<updated>2026-12-27T18:00:26.528Z</updated>
+<summary>Verdict: verified. Public measurements: 139. record_sha256 9e2630eb213314674d2d29b39ea32de3428e7ed3beafd2e1bd1487b7861fc77c, recomputable from the published bytes. Listing is not endorsement. A passing verdict means the measured conditions passed on that date, from the vantage that measured them.</summary>
 </entry>
 <entry>
 <title>KIRA intake desk for renovation questions: verified</title>
 <link href="https://gate.horizonshield.dev/history?endpoint=https%3A%2F%2Fweb.horizonshield.dev%2Fmcp" rel="alternate"/>
 <id>https://web.horizonshield.dev/mcp</id>
-<updated>2026-12-26T18:00:21.642Z</updated>
-<summary>Verdict: verified. Public measurements: 138. record_sha256 9c741bcd000bbb92fcc03ce8d2beeb213f1d96378810c06cf9b81f50c06defee, recomputable from the published bytes. Listing is not endorsement. A passing verdict means the measured conditions passed on that date, from the vantage that measured them.</summary>
+<updated>2026-12-27T18:00:28.247Z</updated>
+<summary>Verdict: verified. Public measurements: 139. record_sha256 fedcb3b121c3588d5bf24ac40b8eaba58f708debe2d7f28c82e8ed4f6fc57d63, recomputable from the published bytes. Listing is not endorsement. A passing verdict means the measured conditions passed on that date, from the vantage that measured them.</summary>
 </entry>
 <entry>
 <title>JIDEC, the Bitcoin anchored public ledger: pending</title>
 <link href="https://gate.horizonshield.dev/history?endpoint=https%3A%2F%2Fjidec.horizonshield.dev%2Fmcp" rel="alternate"/>
 <id>https://jidec.horizonshield.dev/mcp</id>
-<updated>2026-12-26T18:00:22.168Z</updated>
-<summary>Verdict: pending. Public measurements: 136. record_sha256 629bd15bd09ae99913200cc5a3f44ea5e2a9cb56632980870cab12622dc9bfc8, recomputable from the published bytes. Listing is not endorsement. A passing verdict means the measured conditions passed on that date, from the vantage that measured them.</summary>
+<updated>2026-12-27T18:00:29.362Z</updated>
+<summary>Verdict: pending. Public measurements: 137. record_sha256 9ce5d1f417d48b5de53dcb649df44d6fb20d066e587a755233b6fed07a22d3f0, recomputable from the published bytes. Listing is not endorsement. A passing verdict means the measured conditions passed on that date, from the vantage that measured them.</summary>
 </entry>
 <entry>
 <title>Reform Shokunin Co., Ltd. (member No.001, Aichi): verified</title>
 <link href="https://gate.horizonshield.dev/history?endpoint=https%3A%2F%2Fp001.horizonshield.dev%2Fmcp" rel="alternate"/>
 <id>https://p001.horizonshield.dev/mcp</id>
-<updated>2026-12-26T18:00:22.813Z</updated>
-<summary>Verdict: verified. Public measurements: 138. record_sha256 59d0e98cabe1df81538a52830d41e675ee9226bf18b597ad86186cfe29f8f5b4, recomputable from the published bytes. Listing is not endorsement. A passing verdict means the measured conditions passed on that date, from the vantage that measured them.</summary>
+<updated>2026-12-27T18:00:30.459Z</updated>
+<summary>Verdict: verified. Public measurements: 139. record_sha256 9961aac8546db8c3f8b5642aec2beb8046bc6068e2d28d0c25a30edb6f48f5e9, recomputable from the published bytes. Listing is not endorsement. A passing verdict means the measured conditions passed on that date, from the vantage that measured them.</summary>
 </entry>
 <entry>
 <title>Mineo Toyo Juki Co., Ltd. (member No.002): verified</title>
 <link href="https://gate.horizonshield.dev/history?endpoint=https%3A%2F%2Fp002.horizonshield.dev%2Fmcp" rel="alternate"/>
 <id>https://p002.horizonshield.dev/mcp</id>
-<updated>2026-12-26T18:00:23.492Z</updated>
-<summary>Verdict: verified. Public measurements: 138. record_sha256 c3df3849fb755b46e049e8434186d11e35609adbc61ca05e03b8e914b816dc7a, recomputable from the published bytes. Listing is not endorsement. A passing verdict means the measured conditions passed on that date, from the vantage that measured them.</summary>
+<updated>2026-12-27T18:00:31.515Z</updated>
+<summary>Verdict: verified. Public measurements: 139. record_sha256 1313fc28dc7d00e701fa5e8964d5eb5b2016f88932eb03cf24ebd39fe632c696, recomputable from the published bytes. Listing is not endorsement. A passing verdict means the measured conditions passed on that date, from the vantage that measured them.</summary>
 </entry>
 <entry>
 <title>The verification gate, measuring itself: verified</title>
 <link href="https://gate.horizonshield.dev/history?endpoint=https%3A%2F%2Fgate.horizonshield.dev%2Fmcp" rel="alternate"/>
 <id>https://gate.horizonshield.dev/mcp</id>
-<updated>2026-12-26T18:00:24.134Z</updated>
-<summary>Verdict: verified. Public measurements: 138. record_sha256 46c42f501ed8dba7a38ca5fde6e94f2d157adbd79a56fb6b0d45ffc85d2f94c3, recomputable from the published bytes. Listing is not endorsement. A passing verdict means the measured conditions passed on that date, from the vantage that measured them.</summary>
+<updated>2026-12-27T18:00:32.536Z</updated>
+<summary>Verdict: verified. Public measurements: 139. record_sha256 f20f9174a191a6ec328537eb30764928762d9a1baa547ee3158f4f41562752c6, recomputable from the published bytes. Listing is not endorsement. A passing verdict means the measured conditions passed on that date, from the vantage that measured them.</summary>
 </entry>
 <entry>
 <title>Femtech source registry (verify sources, never diagnose): verified</title>
 <link href="https://gate.horizonshield.dev/history?endpoint=https%3A%2F%2Ffemtech.horizonshield.dev%2Fmcp" rel="alternate"/>
 <id>https://femtech.horizonshield.dev/mcp</id>
-<updated>2026-12-26T18:00:19.074Z</updated>
-<summary>Verdict: verified. Public measurements: 116. record_sha256 bcb90fbddaace29f3953c0fe4c4fcb265ebce1f1657d925251ce302134cb4bd6, recomputable from the published bytes. Listing is not endorsement. A passing verdict means the measured conditions passed on that date, from the vantage that measured them.</summary>
+<updated>2026-12-27T18:00:22.852Z</updated>
+<summary>Verdict: verified. Public measurements: 117. record_sha256 994a011d89c46f91090abbd1146a2733155910d43341801ef8fa75b6df21a674, recomputable from the published bytes. Listing is not endorsement. A passing verdict means the measured conditions passed on that date, from the vantage that measured them.</summary>
 </entry>
 <entry>
 <title>Construction cost data (JCCDB for Japan, USCCDB for the United States): pending</title>
 <link href="https://gate.horizonshield.dev/history?endpoint=https%3A%2F%2Fccdb.horizonshield.dev%2Fmcp" rel="alternate"/>
 <id>https://ccdb.horizonshield.dev/mcp</id>
-<updated>2026-12-26T18:00:13.005Z</updated>
-<summary>Verdict: pending. Public measurements: 76. record_sha256 89d7272b3ab3291793b20041e650c95b193f2c6f1f02e36a7343f8c8cfce5e3e, recomputable from the published bytes. Listing is not endorsement. A passing verdict means the measured conditions passed on that date, from the vantage that measured them.</summary>
+<updated>2026-12-27T18:00:17.203Z</updated>
+<summary>Verdict: pending. Public measurements: 77. record_sha256 dbd3aa9e7ceb3eb8b1866f3ea4f7518870d31b67b5ab631c0e80d4fbef973f19, recomputable from the published bytes. Listing is not endorsement. A passing verdict means the measured conditions passed on that date, from the vantage that measured them.</summary>
 </entry>
 <entry>
 <title>https://intel.twzrd.xyz/mcp: pending</title>
@@ -145,8 +145,8 @@
 <title>https://rag-diet.agentdiet.dev/mcp: verified</title>
 <link href="https://gate.horizonshield.dev/history?endpoint=https%3A%2F%2Frag-diet.agentdiet.dev%2Fmcp" rel="alternate"/>
 <id>https://rag-diet.agentdiet.dev/mcp</id>
-<updated>2026-12-23T18:00:48.563Z</updated>
-<summary>Verdict: verified. Public measurements: 11. record_sha256 f09217b3a49e1a0607b62ff75c59570d5007ac2cb876a088a320ba18151e7322, recomputable from the published bytes. Listing is not endorsement. A passing verdict means the measured conditions passed on that date, from the vantage that measured them.</summary>
+<updated>2026-12-27T18:00:39.027Z</updated>
+<summary>Verdict: verified. Public measurements: 12. record_sha256 168a3ec9313c9bbff499c1fcfa3524e75646da38a16e3d44b21a650d09ed65bc, recomputable from the published bytes. Listing is not endorsement. A passing verdict means the measured conditions passed on that date, from the vantage that measured them.</summary>
 </entry>
 <entry>
 <title>https://prompt-guard.agentdiet.dev/mcp: verified</title>
@@ -278,15 +278,15 @@
 <title>https://whale-momentum.agentdiet.dev/mcp: verified</title>
 <link href="https://gate.horizonshield.dev/history?endpoint=https%3A%2F%2Fwhale-momentum.agentdiet.dev%2Fmcp" rel="alternate"/>
 <id>https://whale-momentum.agentdiet.dev/mcp</id>
-<updated>2026-12-17T18:02:45.313Z</updated>
-<summary>Verdict: verified. Public measurements: 9. record_sha256 819b0d9752fddaf2f600b0ab3d3731e7aa5e3d6b5c2ed83e2df91b9b7b9cbe26, recomputable from the published bytes. Listing is not endorsement. A passing verdict means the measured conditions passed on that date, from the vantage that measured them.</summary>
+<updated>2026-12-27T18:00:35.254Z</updated>
+<summary>Verdict: verified. Public measurements: 10. record_sha256 674dd5508e2691a54d8f34c5073e708e7f0b259391f5cb8420c34dac7d939b5d, recomputable from the published bytes. Listing is not endorsement. A passing verdict means the measured conditions passed on that date, from the vantage that measured them.</summary>
 </entry>
 <entry>
 <title>https://alpha-stream.agentdiet.dev/mcp: verified</title>
 <link href="https://gate.horizonshield.dev/history?endpoint=https%3A%2F%2Falpha-stream.agentdiet.dev%2Fmcp" rel="alternate"/>
 <id>https://alpha-stream.agentdiet.dev/mcp</id>
-<updated>2026-12-18T18:00:35.596Z</updated>
-<summary>Verdict: verified. Public measurements: 11. record_sha256 0b7f42a8e787ce78f87086ae935dbe544229a073dcfcf72bcce018994a65fee1, recomputable from the published bytes. Listing is not endorsement. A passing verdict means the measured conditions passed on that date, from the vantage that measured them.</summary>
+<updated>2026-12-27T18:00:36.454Z</updated>
+<summary>Verdict: verified. Public measurements: 12. record_sha256 9bd4f05e2c516682a0da710ac922c8861a528d30bab18b8fc627bd0ab749f41c, recomputable from the published bytes. Listing is not endorsement. A passing verdict means the measured conditions passed on that date, from the vantage that measured them.</summary>
 </entry>
 <entry>
 <title>https://mcp-compiler.agentdiet.dev/mcp: verified</title>
@@ -299,8 +299,8 @@
 <title>https://cve-intel.agentdiet.dev/mcp: verified</title>
 <link href="https://gate.horizonshield.dev/history?endpoint=https%3A%2F%2Fcve-intel.agentdiet.dev%2Fmcp" rel="alternate"/>
 <id>https://cve-intel.agentdiet.dev/mcp</id>
-<updated>2026-12-18T18:00:36.734Z</updated>
-<summary>Verdict: verified. Public measurements: 9. record_sha256 17e5412e69207565bf23e5249f3fcf2bb9c5e8325153f8b3eea6394bdaa0979b, recomputable from the published bytes. Listing is not endorsement. A passing verdict means the measured conditions passed on that date, from the vantage that measured them.</summary>
+<updated>2026-12-27T18:00:37.802Z</updated>
+<summary>Verdict: verified. Public measurements: 10. record_sha256 8debeeb0a5249c35a168c62d73f7874fabe1a421abb3826f741b0b192436b1fd, recomputable from the published bytes. Listing is not endorsement. A passing verdict means the measured conditions passed on that date, from the vantage that measured them.</summary>
 </entry>
 <entry>
 <title>https://lampy.taila7a335.ts.net/mcp: pending</title>
