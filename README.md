@@ -207,9 +207,36 @@ Monthly rings (`nenrin-ring-v1`) live in `rings/`, one file per endpoint per mon
 
 Ring 001 covers 2026-08 for eight endpoints. Its sha256 list `rings/2026-08.sha256` is JIDEC entry 32: <https://ledger.horizonshield.dev/ledger/32>.
 
-Rebuild any ring from the same history and compare bytes:
+Rebuild every ring from the files of this repository and compare bytes (Python 3 standard library, no network, a few seconds):
+
+    python3 scripts/close_month.py --check
+
+Or one ring. The rings from 2026-09 on also need the ring before them and the witness records; `<n>` is `batches_to` in `rings/<month>.inputs.json`:
 
     python3 scripts/make_ring.py --verify rings/<slug>/2026-08.json --history history/<slug>.json
+    python3 scripts/make_ring.py --verify rings/<slug>/2026-10.json --history history/<slug>.json --prev rings/<slug>/2026-09.json --witness-dir witness --batches-to <n>
+
+`witness/` holds the witness records as bytes: `batches/<n>.json` is ledger entry n, whose sha256 is the claim that was stamped to Bitcoin, and `records/<sha>` is each record it names. `rings/<month>.sha256` lists the month's files.
+
+### Rings 002 to 004 (2026-09, 2026-10, 2026-11): made late, on 2026-12-29
+
+The paper on Ring 001 ([SSRN 7419998](https://ssrn.com/abstract=7419998), section 8) said that the September ring would be made in the first days of October. It was not. Making a month was a step that a person had to remember, and nobody did for three months. `scripts/close_month.py` now runs every day: it makes the rings of a closed month, and the job turns red on the sixth of the month if one is missing.
+
+Being late did not give anybody a choice of numbers. The history files were committed here day by day, and the ledger entries that carry the witness records were stamped to Bitcoin day by day.
+
+The lists of these three months (`rings/2026-09.sha256`, `rings/2026-10.sha256`, `rings/2026-11.sha256`) are not on the ledger yet. Their entry will be named here when they are.
+
+The September ring was meant to test two paths for the first time, the chain and the witnesses. The chain held. The witness path had faults, all in the builder, all found and fixed before these rings were published:
+
+1. A witness record in the form in which the ledger serves it was dropped without a word, and the ring would have said that there was only one witness.
+2. A witness was counted once per name and machine. The specification counts names, so somebody who updated a computer became two.
+3. The operator's own clients were counted without saying that they are no third party. The rings now say it.
+4. Every instant on which determinism was not measured was put down to a missing consent, also when the gate's own relay had failed. In October 2026 that would have been wrong for 41 instants. The August ring of the gate carries that sentence for 4 instants that had the other reason; it is anchored, so it stays as it is, and this line corrects it.
+
+`scripts/ring_redteam.py` holds a test for each. The rings are published under the v1 columns, as conduct-v1 section 11 asks: the columns of its section 11.8 wait for a second implementation that agrees byte for byte, and the one that rebuilt the August rings (Node.js, below) does not read witness records yet. `--columns v1.1` builds the other form, to compare with.
+
+What the months hold: 239 instants in September, 223 in October (182 reached; on the other 41 the gate's own instrument failed) and 275 in November, over eight and then nine endpoints. Third parties walked two of the endpoints, the gate and the KIRA server. The seven other endpoints have no outside witness, and their rings say so. The two discrepancies of September were filed by the operator's own client against the operator's own gate.
+
 Each August ring also carries an in-toto Statement v1 in a DSSE envelope beside it (`rings/<slug>/2026-08.intoto.dsse.json`): subject = the ring file's sha256, predicateType = `https://gate.horizonshield.dev/ext/conduct/v1`, predicate = the ring's counts copied, never recomputed. Signed ES256 with the same key that signs the agent cards (kid `hs-2026-09`, public key in `rings/jwks.json` and at every worker's `/.well-known/jwks.json`). Verify without the private key: `python3 ring_to_intoto.py --verify rings/<slug>/2026-08.intoto.dsse.json --jwk rings/jwks.json` (the tool lives in horizon-shield, `workers/hs-ledger/nenrin/ring-v1/`). The envelope adds a second door into the same bytes; the ring file stays the unit of record.
 
 ### Independent recompute (record)

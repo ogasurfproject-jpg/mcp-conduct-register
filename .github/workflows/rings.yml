@@ -1,0 +1,32 @@
+name: Rings rebuild
+
+# Rebuilds every published ring from the files of this repository, and runs the tests that try to break the builder.
+# No secret, no network after the checkout.
+
+on:
+  push:
+    branches: [main]
+    paths: ["rings/**", "witness/**", "history/**", "scripts/**", ".github/workflows/rings.yml"]
+  pull_request:
+    paths: ["rings/**", "witness/**", "history/**", "scripts/**", ".github/workflows/rings.yml"]
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Every closed month has its rings, and every ring rebuilds
+        run: python3 scripts/close_month.py --check
+      - name: Try to break the builder
+        run: python3 scripts/ring_redteam.py
+      - name: Try to break the closing of a month
+        run: python3 scripts/close_month_test.py
