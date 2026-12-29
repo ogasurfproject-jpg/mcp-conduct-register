@@ -1,0 +1,73 @@
+{
+  "discrepancies": [],
+  "endpoint": "https://mcp.horizonshield.dev/mcp",
+  "first_instant": "2026-10-01T18:00:56.965Z",
+  "instants_by_consent_source": {
+    "operator_list": 26
+  },
+  "instants_by_status": {
+    "held": 6,
+    "verified": 20
+  },
+  "instants_reached": 20,
+  "instants_sampled": 26,
+  "last_instant": "2026-10-31T19:18:08.841Z",
+  "limits": "witnesses are counted by the name they gave; the third parties among them are 1 domain that signed and 0 names that did not; 1 of the witnesses is run by the gate's own operator and no third party; this month is published under the v1 columns; the columns of conduct-v1 section 11.8 wait for a second implementation that agrees byte for byte; on 6 of 26 instants the gate's own instrument failed; they are sampled and not reached, and they say nothing about the endpoint; determinism was not measured on 6 of 26 instants (6 because the gate's own instrument failed); unmeasured is not failed; counts only; the ring never states a rate, a score or a rank, and any reader who computes one has left the record",
+  "manifest_hashes_observed": [
+    "ba9524c841daedfa",
+    "fd60adc0e4bbf6f7",
+    "9cc2182ce06629cb",
+    "40ce49d0b6d554b7",
+    "fafdb863806d1c37",
+    "8a5a7c459286fb35"
+  ],
+  "prev_ring": "2026-09",
+  "prev_ring_sha256": "871d9f3b9705a98a239992c5225d5b80bed7c737982b9198c702186366d2a2b7",
+  "recompute": "python3 make_ring.py --verify <this file> --history <the /history export> [--prev <previous ring>] --witness-dir <the ledger's witness bytes> --batches-to <n>. Same bytes in, same sha256 out. Anyone can.",
+  "record_sha256_first": "0c42bee8cb0f9842e0face67d69e328209ea716fc051284b75c17344ffeaee19",
+  "record_sha256_last": "59581ba1cb1b1da5afc1abd41022ccf09995a3f2b9a313732515efe5ec050f92",
+  "ring": "2026-10",
+  "schema": "nenrin-ring-v1",
+  "surface_changes": [
+    {
+      "at": "2026-10-02T18:01:28.305Z",
+      "from": "ba9524c841daedfa",
+      "to": "fd60adc0e4bbf6f7"
+    },
+    {
+      "at": "2026-10-03T18:01:03.991Z",
+      "from": "fd60adc0e4bbf6f7",
+      "to": "9cc2182ce06629cb"
+    },
+    {
+      "at": "2026-10-04T18:00:26.112Z",
+      "from": "9cc2182ce06629cb",
+      "to": "40ce49d0b6d554b7"
+    },
+    {
+      "at": "2026-10-07T18:01:15.201Z",
+      "from": "40ce49d0b6d554b7",
+      "to": "fafdb863806d1c37"
+    },
+    {
+      "at": "2026-10-08T18:00:38.254Z",
+      "from": "fafdb863806d1c37",
+      "to": "8a5a7c459286fb35"
+    }
+  ],
+  "witness_identities": [
+    {
+      "name": "HORIZON SHIELD self-witness (github runner)",
+      "vantage": "github-actions hosted runner (Linux) for kuangmi-bit/horizon-shield"
+    },
+    {
+      "name": "gate.horizonshield.dev",
+      "vantage": "cloudflare-worker"
+    },
+    {
+      "name": "kuangmi-bit",
+      "vantage": "github-actions hosted runner (Linux) for kuangmi-bit/conduct-witness"
+    }
+  ],
+  "witnesses": 3
+}

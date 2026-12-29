@@ -1,0 +1,64 @@
+{
+  "discrepancies": [],
+  "endpoint": "https://gate.horizonshield.dev/mcp",
+  "first_instant": "2026-10-02T18:01:17.193Z",
+  "instants_by_consent_source": {
+    "operator_list": 25
+  },
+  "instants_by_status": {
+    "held": 6,
+    "pending": 5,
+    "verified": 14
+  },
+  "instants_reached": 19,
+  "instants_sampled": 25,
+  "last_instant": "2026-10-31T19:18:05.316Z",
+  "limits": "witnesses are counted by the name they gave; the third parties among them are 3 domains that signed and 0 names that did not; 1 of the witnesses is run by the gate's own operator and no third party; this month is published under the v1 columns; the columns of conduct-v1 section 11.8 wait for a second implementation that agrees byte for byte; on 6 of 25 instants the gate's own instrument failed; they are sampled and not reached, and they say nothing about the endpoint; determinism was not measured on 11 of 25 instants (6 because the gate's own instrument failed, 5 for the reason the record gives); unmeasured is not failed; counts only; the ring never states a rate, a score or a rank, and any reader who computes one has left the record",
+  "manifest_hashes_observed": [
+    "5b2607e53a860e1c",
+    "bc95db90c4298dd4",
+    "93f6a53c8bb31598"
+  ],
+  "prev_ring": "2026-09",
+  "prev_ring_sha256": "16633d991e567ee3d547d946278c33893d2614fa9991877e40c5566e8e789c70",
+  "recompute": "python3 make_ring.py --verify <this file> --history <the /history export> [--prev <previous ring>] --witness-dir <the ledger's witness bytes> --batches-to <n>. Same bytes in, same sha256 out. Anyone can.",
+  "record_sha256_first": "046a9b3c81d65f23f32be0306f66dfc2b639aaa8b66280542f78dfe9b6944fcd",
+  "record_sha256_last": "1c8bc186955ceb10678dfabcbbba4d99e2e6ae604a79451623b58759e5701600",
+  "ring": "2026-10",
+  "schema": "nenrin-ring-v1",
+  "surface_changes": [
+    {
+      "at": "2026-10-07T18:01:23.779Z",
+      "from": "5b2607e53a860e1c",
+      "to": "bc95db90c4298dd4"
+    },
+    {
+      "at": "2026-10-09T18:00:45.375Z",
+      "from": "bc95db90c4298dd4",
+      "to": "93f6a53c8bb31598"
+    }
+  ],
+  "witness_identities": [
+    {
+      "name": "HORIZON SHIELD self-witness (github runner)",
+      "vantage": "github-actions hosted runner (Linux) for kuangmi-bit/horizon-shield"
+    },
+    {
+      "name": "babyblueviper1",
+      "vantage": "VPS hosting api.babyblueviper.com"
+    },
+    {
+      "name": "gate.horizonshield.dev",
+      "vantage": "cloudflare-worker"
+    },
+    {
+      "name": "kuangmi-bit",
+      "vantage": "github-actions hosted runner (Linux) for kuangmi-bit/conduct-witness"
+    },
+    {
+      "name": "pipavlo82",
+      "vantage": "Pavlo-controlled Windows PC; Codex-assisted; Python urllib"
+    }
+  ],
+  "witnesses": 5
+}

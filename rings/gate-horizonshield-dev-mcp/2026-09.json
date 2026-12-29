@@ -1,0 +1,68 @@
+{
+  "discrepancies": [
+    "6726da55f083ab3af75bd919d9825f5b32c4eb802b71590673f40da556902478",
+    "af96c4a646c4f9df564a104f84350751ab4adc5145a3e23c544a50acdf9d5a6b"
+  ],
+  "endpoint": "https://gate.horizonshield.dev/mcp",
+  "first_instant": "2026-09-01T18:00:17.400Z",
+  "instants_by_consent_source": {
+    "none": 3,
+    "operator_list": 27
+  },
+  "instants_by_status": {
+    "verified": 30
+  },
+  "instants_reached": 30,
+  "instants_sampled": 30,
+  "last_instant": "2026-09-30T18:01:16.936Z",
+  "limits": "witnesses are counted by the name they gave; the third parties among them are 2 domains that signed and 2 names that did not; 1 of the witnesses is run by the gate's own operator and no third party; 0 of the discrepancies were filed by a third party; this month is published under the v1 columns; the columns of conduct-v1 section 11.8 wait for a second implementation that agrees byte for byte; counts only; the ring never states a rate, a score or a rank, and any reader who computes one has left the record",
+  "manifest_hashes_observed": [
+    "591dbbf12456b7fa",
+    "5b2607e53a860e1c"
+  ],
+  "prev_ring": "2026-08",
+  "prev_ring_sha256": "e473f71705e5e440ba2c0197545df04f88926314208c2dfc915c1b40b5dd440b",
+  "recompute": "python3 make_ring.py --verify <this file> --history <the /history export> [--prev <previous ring>] --witness-dir <the ledger's witness bytes> --batches-to <n>. Same bytes in, same sha256 out. Anyone can.",
+  "record_sha256_first": "e9c60f355f34130131717322ac32a9abc3891746be5637880b0714ed08260d9b",
+  "record_sha256_last": "69435da6641e04fe31fd0136430e7378f669cdc2210a36ab29f4932bd70ecdc3",
+  "ring": "2026-09",
+  "schema": "nenrin-ring-v1",
+  "surface_changes": [
+    {
+      "at": "2026-09-28T18:01:21.701Z",
+      "from": "591dbbf12456b7fa",
+      "to": "5b2607e53a860e1c"
+    }
+  ],
+  "witness_identities": [
+    {
+      "name": "Federico Blanco Sanchez-Llanos (invinoveritas operator, babyblueviper1)",
+      "vantage": "invinoveritas operating infrastructure (VPS) -- the same vantage disclosed on the operator's prior 2026-08-18 witness walk of invinoveritas's own /verify-proof (ledger.horizonshield.dev/witness/0d370804...), genuinely independent of Toshikatsu's residential Japan connection and of HORIZON SHIELD's own infrastructure entirely"
+    },
+    {
+      "name": "HORIZON SHIELD self-witness (github runner)",
+      "vantage": "github-actions hosted runner (Linux) for ogasurfproject-jpg/horizon-shield"
+    },
+    {
+      "name": "api.babyblueviper.com",
+      "vantage": "Hetzner VPS (api.babyblueviper.com host), public internet, no special access"
+    },
+    {
+      "name": "babyblueviper1 (invinoveritas, api.babyblueviper.com)",
+      "vantage": "invinoveritas VPS (Linux, US datacenter), a2a_conduct_walk.py reference client, stdlib urllib transport"
+    },
+    {
+      "name": "gate.horizonshield.dev",
+      "vantage": "cloudflare-worker"
+    },
+    {
+      "name": "invinoveritas (api.babyblueviper.com)",
+      "vantage": "Hetzner US server, direct HTTPS"
+    },
+    {
+      "name": "pipavlo82",
+      "vantage": "Pavlo-controlled Windows PC; Codex-assisted; Python urllib"
+    }
+  ],
+  "witnesses": 7
+}

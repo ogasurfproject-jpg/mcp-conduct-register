@@ -1,0 +1,35 @@
+{
+  "discrepancies": [],
+  "endpoint": "https://p001.horizonshield.dev/mcp",
+  "first_instant": "2026-10-01T18:01:11.251Z",
+  "instants_by_consent_source": {
+    "none": 4,
+    "well_known": 21
+  },
+  "instants_by_status": {
+    "held": 4,
+    "verified": 21
+  },
+  "instants_reached": 21,
+  "instants_sampled": 25,
+  "last_instant": "2026-10-31T19:18:02.022Z",
+  "limits": "one witness only, so no discrepancy could have been recorded this month; a single witness can be wrong and nobody was positioned to say so; this month is published under the v1 columns; the columns of conduct-v1 section 11.8 wait for a second implementation that agrees byte for byte; on 4 of 25 instants the gate's own instrument failed; they are sampled and not reached, and they say nothing about the endpoint; determinism was not measured on 4 of 25 instants (4 because the gate's own instrument failed); unmeasured is not failed; counts only; the ring never states a rate, a score or a rank, and any reader who computes one has left the record",
+  "manifest_hashes_observed": [
+    "37fc4ba3477853ee"
+  ],
+  "prev_ring": "2026-09",
+  "prev_ring_sha256": "91ad7dedcee125f250e16dcd128b54ed88bd8c3087dedef00d110a56a2a25046",
+  "recompute": "python3 make_ring.py --verify <this file> --history <the /history export> [--prev <previous ring>] --witness-dir <the ledger's witness bytes> --batches-to <n>. Same bytes in, same sha256 out. Anyone can.",
+  "record_sha256_first": "706aae2e78d10abd956caf319d6ed8f4c6d7d1f15582759e476b10162cd0401c",
+  "record_sha256_last": "f150dcfeaa868992f1cb075648673c6bb4d60e9a287d8964148ba4ed10a369de",
+  "ring": "2026-10",
+  "schema": "nenrin-ring-v1",
+  "surface_changes": [],
+  "witness_identities": [
+    {
+      "name": "gate.horizonshield.dev",
+      "vantage": "cloudflare-worker"
+    }
+  ],
+  "witnesses": 1
+}

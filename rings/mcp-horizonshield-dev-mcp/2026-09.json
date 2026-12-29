@@ -1,0 +1,62 @@
+{
+  "discrepancies": [],
+  "endpoint": "https://mcp.horizonshield.dev/mcp",
+  "first_instant": "2026-09-01T18:00:06.646Z",
+  "instants_by_consent_source": {
+    "none": 3,
+    "operator_list": 27
+  },
+  "instants_by_status": {
+    "pending": 2,
+    "verified": 28
+  },
+  "instants_reached": 30,
+  "instants_sampled": 30,
+  "last_instant": "2026-09-30T18:00:59.202Z",
+  "limits": "witnesses are counted by the name they gave; the third parties among them are 0 domains that signed and 1 name that did not; 1 of the witnesses is run by the gate's own operator and no third party; this month is published under the v1 columns; the columns of conduct-v1 section 11.8 wait for a second implementation that agrees byte for byte; counts only; the ring never states a rate, a score or a rank, and any reader who computes one has left the record",
+  "manifest_hashes_observed": [
+    "2b3edd31ec46ca38",
+    "c7c4dfe8b58a5106",
+    "91594008a6b8698c",
+    "ba9524c841daedfa"
+  ],
+  "prev_ring": "2026-08",
+  "prev_ring_sha256": "9ca61125dcb3e566a34e4542641324987b1fa2a3f1f5f8c5086126f45aa4b953",
+  "recompute": "python3 make_ring.py --verify <this file> --history <the /history export> [--prev <previous ring>] --witness-dir <the ledger's witness bytes> --batches-to <n>. Same bytes in, same sha256 out. Anyone can.",
+  "record_sha256_first": "5521b87fd8ee7a58b0215acb1826d4817559489b5a6c6e156844c87c38f808c1",
+  "record_sha256_last": "56b37d2edfc99aaa54d013fb0b89301fa94df24e146f8b1bdc4a596f68c57c60",
+  "ring": "2026-09",
+  "schema": "nenrin-ring-v1",
+  "surface_changes": [
+    {
+      "at": "2026-09-13T18:01:07.217Z",
+      "from": "2b3edd31ec46ca38",
+      "to": "c7c4dfe8b58a5106"
+    },
+    {
+      "at": "2026-09-26T18:00:18.646Z",
+      "from": "c7c4dfe8b58a5106",
+      "to": "91594008a6b8698c"
+    },
+    {
+      "at": "2026-09-27T18:01:09.100Z",
+      "from": "91594008a6b8698c",
+      "to": "ba9524c841daedfa"
+    }
+  ],
+  "witness_identities": [
+    {
+      "name": "Baby Blue Viper (invinoveritas)",
+      "vantage": "invinoveritas VPS, independent network, not horizon-shield infra"
+    },
+    {
+      "name": "HORIZON SHIELD self-witness (github runner)",
+      "vantage": "github-actions hosted runner (Linux) for ogasurfproject-jpg/horizon-shield"
+    },
+    {
+      "name": "gate.horizonshield.dev",
+      "vantage": "cloudflare-worker"
+    }
+  ],
+  "witnesses": 3
+}

@@ -1,0 +1,42 @@
+{
+  "discrepancies": [],
+  "endpoint": "https://gate.horizonshield.dev/mcp",
+  "first_instant": "2026-11-01T19:18:07.471Z",
+  "instants_by_consent_source": {
+    "operator_list": 31
+  },
+  "instants_by_status": {
+    "pending": 5,
+    "verified": 26
+  },
+  "instants_reached": 31,
+  "instants_sampled": 31,
+  "last_instant": "2026-11-30T18:00:50.382Z",
+  "limits": "witnesses are counted by the name they gave; the third parties among them are 1 domain that signed and 0 names that did not; 1 of the witnesses is run by the gate's own operator and no third party; this month is published under the v1 columns; the columns of conduct-v1 section 11.8 wait for a second implementation that agrees byte for byte; determinism was not measured on 5 of 31 instants (5 for the reason the record gives); unmeasured is not failed; counts only; the ring never states a rate, a score or a rank, and any reader who computes one has left the record",
+  "manifest_hashes_observed": [
+    "93f6a53c8bb31598"
+  ],
+  "prev_ring": "2026-10",
+  "prev_ring_sha256": "54a0fa807fa0f439b5937e62d2a1671b61610382f5ba63c2b5c2bef711d91658",
+  "recompute": "python3 make_ring.py --verify <this file> --history <the /history export> [--prev <previous ring>] --witness-dir <the ledger's witness bytes> --batches-to <n>. Same bytes in, same sha256 out. Anyone can.",
+  "record_sha256_first": "9db9148ab2e259632ec3806e67333566623e4f798e5af7f28cf3be0965216a8d",
+  "record_sha256_last": "2945879b6744b4c6a2804ffbd5fc37fb8e532d99cd250fbd79818091bba4693b",
+  "ring": "2026-11",
+  "schema": "nenrin-ring-v1",
+  "surface_changes": [],
+  "witness_identities": [
+    {
+      "name": "HORIZON SHIELD self-witness (github runner)",
+      "vantage": "github-actions hosted runner (Linux) for kuangmi-bit/horizon-shield"
+    },
+    {
+      "name": "gate.horizonshield.dev",
+      "vantage": "cloudflare-worker"
+    },
+    {
+      "name": "kuangmi-bit",
+      "vantage": "github-actions hosted runner (Linux) for kuangmi-bit/conduct-witness"
+    }
+  ],
+  "witnesses": 3
+}
