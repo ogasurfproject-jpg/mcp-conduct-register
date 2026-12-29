@@ -45,6 +45,24 @@ jobs:
         id: rings
         run: python3 scripts/close_month.py --build
         continue-on-error: true
+      # The list of a month's hashes is stamped on the day it is made. 2026-08 is ledger entry 32 and has its proof there.
+      # A proof that is still pending is replaced only by its own confirmed form.
+      - name: Stamp the lists of hashes to Bitcoin (OpenTimestamps)
+        run: |
+          set +e
+          python3 -m pip install -q --no-input --disable-pip-version-check "opentimestamps-client==0.8.0" "opentimestamps==0.5.0" "python-bitcoinlib==0.12.2"
+          confirmed() { ots info "$1" 2>/dev/null | grep -q "BitcoinBlockHeaderAttestation"; }
+          for f in rings/20[0-9][0-9]-[0-9][0-9].sha256; do
+            [ "$f" = "rings/2026-08.sha256" ] && continue
+            [ -f "$f.ots" ] || { ots stamp "$f" && echo "stamped $f" | tee -a "$GITHUB_STEP_SUMMARY"; }
+            [ -f "$f.ots" ] || continue
+            confirmed "$f.ots" && continue
+            cp "$f.ots" "$RUNNER_TEMP/up.ots"
+            ots upgrade "$RUNNER_TEMP/up.ots" >/dev/null 2>&1
+            if confirmed "$RUNNER_TEMP/up.ots"; then mv "$RUNNER_TEMP/up.ots" "$f.ots" && echo "confirmed $f" | tee -a "$GITHUB_STEP_SUMMARY"; fi
+            rm -f "$RUNNER_TEMP/up.ots" "$RUNNER_TEMP/up.ots.bak"
+          done
+          exit 0
       - name: Commit if the register, the archive or the rings changed
         run: |
           git config user.name "register bot"
