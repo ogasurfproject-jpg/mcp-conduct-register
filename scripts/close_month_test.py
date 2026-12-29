@@ -104,6 +104,50 @@ rc, out = run(d, "--build", DAY)
 case("a month is not closed on a copy of the ledger that may miss its last day", rc == 1 and "not yet, the copy of the ledger" in out
      and not os.path.exists(os.path.join(d, "rings/2026-11.sha256")), out)
 
+d = copy(); os.remove(os.path.join(d, "rings/2026-11.sha256.ots"))
+case("a list without its proof of time is red from the sixth on", run(d, "--check", "2026-12-05")[0] == 0
+     and "rings/2026-11.sha256 has no proof of time" in run(d, "--check", "2026-12-06")[1])
+d = copy(); shutil.copy(os.path.join(d, "rings/2026-10.sha256.ots"), os.path.join(d, "rings/2026-11.sha256.ots"))
+rc, out = run(d, "--check", DAY)
+case("a proof of time about another list is red", rc == 1 and "rings/2026-11.sha256.ots is not about this list" in out, out)
+
+# The first month under the columns of conduct-v1 section 11.8 is December, built here from what the history holds so far.
+d = copy()
+
+
+def fetched(b):
+    j = json.loads(b)
+    j["archive"]["last_fetch_at"] = "2027-01-02T18:45:00Z"
+    return json.dumps(j).encode()
+
+
+for f in sorted(os.listdir(os.path.join(d, "history"))):
+    edit(os.path.join(d, "history", f), fetched)
+edit(os.path.join(d, "witness/copy.json"), lambda b: json.dumps(dict(json.loads(b), mirrored_at="2027-01-02T03:17:00Z")).encode())
+rc, out = run(d, "--build", "2027-01-03")
+p = os.path.join(d, "rings/gate-horizonshield-dev-mcp/2026-12.json")
+j = json.load(open(p)) if os.path.exists(p) else {}
+case("December is the first month under the columns of section 11.8", rc == 0 and "witnesses_signed" in j and "wait for a second" not in j["limits"]
+     and json.load(open(os.path.join(d, "rings/2026-12.inputs.json")))["columns"] == "v1.1"
+     and "witnesses_signed" not in json.load(open(p.replace("2026-12", "2026-11"))), out)
+
+# second_builder.py: the other implementation is played by this one's own output, and then spoiled.
+sb = lambda ours, theirs: subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "second_builder.py"), "--root", d, "--ours", ours,
+                                          "--theirs", theirs], capture_output=True, text=True)
+ours, theirs = os.path.join(d, "ours"), os.path.join(d, "theirs")
+subprocess.run([sys.executable, os.path.join(d, "scripts", "close_month.py"), "--out", ours, "--root", d], check=True, capture_output=True)
+shutil.copytree(ours, theirs)
+q = sb(ours, theirs)
+case("a second builder with the same bytes is green, over both sets of columns", q.returncode == 0 and "every published ring" in q.stdout, q.stdout + q.stderr)
+t = os.path.join(theirs, "v1.1/gate-horizonshield-dev-mcp/2026-12.json")
+edit(t, lambda b: b.replace(b'"witnesses": ', b'"witnesses": 1'))
+q = sb(ours, theirs)
+case("one number that differs is red", q.returncode == 1 and "2026-12" in q.stdout, q.stdout + q.stderr)
+os.remove(t); q = sb(ours, theirs)
+case("a ring that the second builder left out is red", q.returncode == 1 and "did not build" in q.stdout, q.stdout + q.stderr)
+shutil.rmtree(theirs); q = sb(ours, theirs)
+case("a second builder that wrote nothing is red", q.returncode == 1, q.stdout + q.stderr)
+
 d = copy()
 case("on 5 January December is not red yet, on 6 January it is", run(d, "--check", "2027-01-05")[0] == 0
      and "no ring for 2026-12" in run(d, "--check", "2027-01-06")[1])

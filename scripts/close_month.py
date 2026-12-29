@@ -4,6 +4,8 @@ Make the rings of every month that has closed, and say so in red when one is mis
 
     python3 scripts/close_month.py --build     make what is missing (never rewrites a ring), then check everything
     python3 scripts/close_month.py --check     check only
+    python3 scripts/close_month.py --out DIR   build every published ring under both sets of columns into DIR/v1 and
+                                               DIR/v1.1, to hold against another implementation (second_builder.py)
 
 Why this exists: the rings of September, October and November 2026 were not made in the first days of the next month,
 because making them was a step that a person had to remember. The daily job of this repository runs this file now.
@@ -12,7 +14,10 @@ For every endpoint in rings/endpoints.txt and every closed month since its first
   - the ring exists, and this repository's own bytes rebuild it, byte for byte, chained to the month before;
   - rings/<month>.inputs.json names what went in: the history records by one hash, the witness records and the ledger
     batches that carried them, and the last ledger entry that was read;
-  - rings/<month>.sha256 lists the ring files (and, from 2026-09, the inputs file). That list is what gets anchored.
+  - rings/<month>.sha256 lists the ring files (and, from 2026-09, the inputs file). That list is what gets anchored;
+  - rings/<month>.sha256.ots is an OpenTimestamps proof that starts from the hash of that list (from 2026-09; the proof of
+    2026-08 is on the ledger, entry 32). Whether Bitcoin confirms it is for `ots verify`; that it is there, and is about
+    these bytes, is checked here.
 A month is closed three days after its last day, when the copy of the ledger and every history file reach past it.
 """
 import argparse, datetime, hashlib, importlib.util, io, json, os, sys
@@ -24,6 +29,7 @@ spec.loader.exec_module(R)
 FIRST_WITH_INPUTS = "2026-09"      # Ring 001 (2026-08) was anchored before there was an inputs file
 CLOSE_AFTER_DAYS = 3
 RED_AFTER_DAYS = 6
+OTS_HEAD = b"\x00OpenTimestamps\x00\x00Proof\x00\xbf\x89\xe2\xe8\x84\xe8\x92\x94\x01\x08"    # version 1, SHA-256 of a file
 
 
 def sha(b):
@@ -153,6 +159,34 @@ def all_between(first, month):
         m = next_month(m)
 
 
+def write_both(root, eps, out):
+    """Every published ring, rebuilt here under both sets of columns. The chain runs over the published files."""
+    n = 0
+    for ep, slug, first in eps:
+        prev_path = None
+        for month in all_between(first, "9999-12"):
+            path = os.path.join(root, "rings", slug, month + ".json")
+            if not os.path.exists(path):
+                break
+            doc, _ = history(root, slug, month)
+            recs = []
+            if month >= FIRST_WITH_INPUTS:
+                inp = json.loads(read(os.path.join(root, "rings", month + ".inputs.json")).decode("utf-8"))
+                recs, _ = R.load_witness_dir(os.path.join(root, "witness"), month, inp["witness"]["batches_to"])
+            prev = R.load_prev(prev_path) if prev_path else None
+            for cols in ("v1", "v1.1"):
+                if cols == "v1.1" and month < R.V11_FROM:
+                    continue
+                p = os.path.join(out, cols, slug, month + ".json")
+                os.makedirs(os.path.dirname(p), exist_ok=True)
+                with io.open(p, "wb") as f:
+                    f.write(R.ring_bytes(R.build_ring(ep, month, doc["entries"], prev, recs, cols)))
+                n += 1
+            prev_path = path
+    print("%d rings written to %s" % (n, out))
+    return 0 if n else 1
+
+
 def check(root, eps, today):
     bad, n = [], 0
     closed = {ep: list(months(first, today, RED_AFTER_DAYS)) for ep, slug, first in eps}
@@ -196,6 +230,12 @@ def check(root, eps, today):
         lp = os.path.join(root, "rings", month + ".sha256")
         if not os.path.exists(lp) or read(lp) != list_bytes(root, month):
             bad.append("rings/%s.sha256 does not list the files of that month" % month)
+        elif month >= FIRST_WITH_INPUTS:
+            if not os.path.exists(lp + ".ots"):
+                if (today - first_day_after(month)).days >= RED_AFTER_DAYS - 1:
+                    bad.append("rings/%s.sha256 has no proof of time (.ots)" % month)
+            elif not read(lp + ".ots").startswith(OTS_HEAD + hashlib.sha256(read(lp)).digest()):
+                bad.append("rings/%s.sha256.ots is not about this list" % month)
     print("%d rings rebuilt over %d months: %s" % (n, len(seen), ", ".join("%s (%d)" % (m, len(seen[m])) for m in sorted(seen))))
     for b in bad:
         print("RED  " + b)
@@ -207,11 +247,14 @@ def main():
     g = p.add_mutually_exclusive_group(required=True)
     g.add_argument("--build", action="store_true")
     g.add_argument("--check", action="store_true")
+    g.add_argument("--out", metavar="DIR")
     p.add_argument("--root", default=os.path.dirname(HERE))
     p.add_argument("--today", help="YYYY-MM-DD, for tests; default is the UTC day")
     a = p.parse_args()
     today = datetime.date.fromisoformat(a.today) if a.today else datetime.datetime.now(datetime.timezone.utc).date()
     eps = endpoints(a.root)
+    if a.out:
+        return write_both(a.root, eps, a.out)
     if a.build:
         for month in months(min(f for _, _, f in eps), today, CLOSE_AFTER_DAYS):
             if any(first <= month and not os.path.exists(os.path.join(a.root, "rings", slug, month + ".json"))
