@@ -224,7 +224,7 @@ The paper on Ring 001 ([SSRN 7419998](https://ssrn.com/abstract=7419998), sectio
 
 Being late did not give anybody a choice of numbers. The history files were committed here day by day, and the ledger entries that carry the witness records were stamped to Bitcoin day by day. Each list has its own proof of time beside it, `rings/<month>.sha256.ots` (OpenTimestamps), made on the day the list was made: it shows when the list existed, which is late.
 
-The lists of these three months (`rings/2026-09.sha256`, `rings/2026-10.sha256`, `rings/2026-11.sha256`) are not on the ledger yet. Their entry will be named here when they are.
+The lists of these three months are on the ledger since the same day: `rings/2026-09.sha256` is JIDEC entry 608 (<https://ledger.horizonshield.dev/ledger/608>), `rings/2026-10.sha256` is entry 609 (<https://ledger.horizonshield.dev/ledger/609>) and `rings/2026-11.sha256` is entry 610 (<https://ledger.horizonshield.dev/ledger/610>). An entry holds the list byte for byte, and its title says that it was made late.
 
 The September ring was meant to test two paths for the first time, the chain and the witnesses. The chain held. The witness path had faults, all in the builder, all found and fixed before these rings were published:
 
