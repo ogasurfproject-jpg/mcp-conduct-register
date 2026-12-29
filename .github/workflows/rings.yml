@@ -48,7 +48,7 @@ jobs:
           persist-credentials: false
       - name: Fetch the second builder at its pinned commit
         run: |
-          curl -sSfL --retry 5 --retry-all-errors -o "$RUNNER_TEMP/make_ring_v2.js" \\
+          curl -sSfL --retry 5 --retry-all-errors -o "$RUNNER_TEMP/make_ring_v2.js" \
             "https://raw.githubusercontent.com/babyblueviper1/invinoveritas/$COMMIT/scripts/nenrin_ring_reimpl/make_ring_v2.js"
           echo "$SHA256  $RUNNER_TEMP/make_ring_v2.js" | sha256sum -c -
       - name: Build every published ring with it, under both sets of columns, without network
