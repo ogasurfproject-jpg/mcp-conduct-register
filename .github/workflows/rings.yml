@@ -1,7 +1,7 @@
 name: Rings rebuild
 
 # Rebuilds every published ring from the files of this repository, and runs the tests that try to break the builder.
-# No secret, no network after the checkout.
+# No secret, no network after the checkout. The second job holds the rings against another person's builder.
 
 on:
   push:
@@ -9,6 +9,9 @@ on:
     paths: ["rings/**", "witness/**", "history/**", "scripts/**", ".github/workflows/rings.yml"]
   pull_request:
     paths: ["rings/**", "witness/**", "history/**", "scripts/**", ".github/workflows/rings.yml"]
+  # The daily job commits with the token of its own run, and such a commit starts no other workflow.
+  schedule:
+    - cron: "50 20 * * *"
   workflow_dispatch: {}
 
 permissions:
@@ -30,3 +33,42 @@ jobs:
         run: python3 scripts/ring_redteam.py
       - name: Try to break the closing of a month
         run: python3 scripts/close_month_test.py
+
+  # make_ring_v2.js is by Federico Blanco Sánchez-Llanos (babyblueviper1/invinoveritas). It is fetched from his repository,
+  # pinned by commit and by sha256, and runs without network. It is not a clean-room implementation: he wrote it while
+  # reading make_ring.py. What it shows is that the published bytes follow from the published inputs, twice.
+  second-builder:
+    runs-on: ubuntu-latest
+    env:
+      COMMIT: f4d9a428d1bf6b6a5ae8be36499df2add8923009
+      SHA256: e507bbdb6ec5735726a840554ba18d6c5b47e927154f2a8fe7183c2c7b5bd4d6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Fetch the second builder at its pinned commit
+        run: |
+          curl -sSfL --retry 5 --retry-all-errors -o "$RUNNER_TEMP/make_ring_v2.js" \\
+            "https://raw.githubusercontent.com/babyblueviper1/invinoveritas/$COMMIT/scripts/nenrin_ring_reimpl/make_ring_v2.js"
+          echo "$SHA256  $RUNNER_TEMP/make_ring_v2.js" | sha256sum -c -
+      - name: Build every published ring with it, under both sets of columns, without network
+        run: |
+          node --version
+          for c in v1 v1.1; do
+            rc=0
+            sudo unshare --net -- sudo -u "$USER" "$(command -v node)" "$RUNNER_TEMP/make_ring_v2.js" "$PWD" --columns "$c" --out "$RUNNER_TEMP/theirs/$c" || rc=$?
+            # With --columns v1 it also compares with the published files and ends with 1 when a month is published under the
+            # other columns (from 2026-12). The comparison that counts is the next step.
+            [ "$rc" -le 1 ] || exit "$rc"
+          done
+      - name: The same bytes as make_ring.py, and as the published files
+        run: |
+          python3 scripts/close_month.py --out "$RUNNER_TEMP/ours"
+          python3 scripts/second_builder.py --ours "$RUNNER_TEMP/ours" --theirs "$RUNNER_TEMP/theirs"
+      - name: One changed number has to be seen
+        run: |
+          f="$RUNNER_TEMP/theirs/v1.1/gate-horizonshield-dev-mcp/2026-11.json"
+          sed -i 's/"witnesses": 3/"witnesses": 4/' "$f"
+          if python3 scripts/second_builder.py --ours "$RUNNER_TEMP/ours" --theirs "$RUNNER_TEMP/theirs"; then
+            echo "the comparison did not see a changed number"; exit 1
+          fi

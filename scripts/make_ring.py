@@ -37,10 +37,11 @@ SCHEMA = "nenrin-ring-v1"
 GATE_WITNESS = {"name": "gate.horizonshield.dev", "vantage": "cloudflare-worker"}
 # conduct-v1.1 (2026-09-07), section 11.8, adds columns for months from 2026-09. The same text says that a month is
 # published under those columns only after a second implementation agrees byte for byte, and until then under the v1
-# columns, saying so. No second implementation has agreed yet, so V11_AGREED_FROM is None and every published month is
-# v1. The columns are built with --columns v1.1, which is what the shared fixture is for.
+# columns, saying so. On 2026-12-29 a second implementation agreed: make_ring_v2.js of babyblueviper1/invinoveritas gives
+# the same bytes for the 26 rings of September to November under these columns. So the first month published under them
+# is 2026-12. The three months before it were already made and stay as they are; --columns v1.1 builds their other form.
 V11_FROM = "2026-09"
-V11_AGREED_FROM = None
+V11_AGREED_FROM = "2026-12"
 V11_LIMIT_UNSIGNED = "unsigned witnesses are counted by the name they gave"
 V11_LIMIT_COLUMNS = ("witnesses_signed and witnesses_unsigned count third parties only; the gate is the measurer, "
                      "counted once under witnesses as before")
