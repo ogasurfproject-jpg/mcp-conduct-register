@@ -40,8 +40,8 @@ jobs:
   second-builder:
     runs-on: ubuntu-latest
     env:
-      COMMIT: f4d9a428d1bf6b6a5ae8be36499df2add8923009
-      SHA256: e507bbdb6ec5735726a840554ba18d6c5b47e927154f2a8fe7183c2c7b5bd4d6
+      COMMIT: 2225f8c40aa9418ef1a9b34a700753e63e3c8fe1
+      SHA256: 47d39014b6342e2653fbe69ae517c0e1c1a416120b0605fd89db21b562322d93
     steps:
       - uses: actions/checkout@v4
         with:
@@ -61,6 +61,15 @@ jobs:
             # other columns (from 2026-12). The comparison that counts is the next step.
             [ "$rc" -le 1 ] || exit "$rc"
           done
+      - name: Its own comparison with the published files, every ring under the columns it was published with, without network
+        run: |
+          set -o pipefail
+          sudo unshare --net -- sudo -u "$USER" "$(command -v node)" "$RUNNER_TEMP/make_ring_v2.js" "$PWD" | tee "$RUNNER_TEMP/own.txt"
+          # One MATCH line for every published ring, so that an empty run is not taken for a good one. It reads the columns from
+          # the ring itself; which columns a month has to have is for close_month.py --check, in the first job.
+          n=$(ls rings/*/????-??.json | wc -l)
+          test "$n" -gt 0
+          test "$(grep -c '^MATCH ' "$RUNNER_TEMP/own.txt")" = "$n"
       - name: The same bytes as make_ring.py, and as the published files
         run: |
           python3 scripts/close_month.py --out "$RUNNER_TEMP/ours"
