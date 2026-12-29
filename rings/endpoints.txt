@@ -1,0 +1,11 @@
+# The endpoints that carry rings, and the first month of each. One per line; lines that start with # are ignored.
+# These are the services that HORIZON SHIELD runs or hosts, measured under the same rules as everybody else.
+https://mcp.horizonshield.dev/mcp 2026-08
+https://hearing.horizonshield.dev/mcp 2026-08
+https://web.horizonshield.dev/mcp 2026-08
+https://jidec.horizonshield.dev/mcp 2026-08
+https://p001.horizonshield.dev/mcp 2026-08
+https://p002.horizonshield.dev/mcp 2026-08
+https://gate.horizonshield.dev/mcp 2026-08
+https://femtech.horizonshield.dev/mcp 2026-08
+https://ccdb.horizonshield.dev/mcp 2026-10
