@@ -28,11 +28,29 @@ jobs:
         run: python3 scripts/build_register.py
       - name: Archive every endpoint's history (append-only)
         run: python3 scripts/archive_history.py
-      - name: Commit if the register or the archive changed
+      # 2026-12-29: the rings. September, October and November 2026 were not made in time, because a person had to
+      # remember it. The daily copy of the ledger gives the witness records, close_month.py makes what is missing, and
+      # the last step is red when a closed month has no ring or a ring no longer rebuilds.
+      - uses: actions/checkout@v4
+        with:
+          repository: ogasurfproject-jpg/horizon-shield
+          path: ledger-copy
+          persist-credentials: false
+          sparse-checkout: |
+            /workers/hs-ledger/nenrin/survive-v0/kept/
+          sparse-checkout-cone-mode: false
+      - name: Archive the ledger's witness records (append-only)
+        run: python3 scripts/archive_witnesses.py --kept ledger-copy/workers/hs-ledger/nenrin/survive-v0/kept --out witness
+      - name: Make the rings of a month that has closed
+        id: rings
+        run: python3 scripts/close_month.py --build
+        continue-on-error: true
+      - name: Commit if the register, the archive or the rings changed
         run: |
           git config user.name "register bot"
           git config user.email "register-bot@users.noreply.github.com"
-          git add README.md register.json feed.xml
-          test -d history && git add history
+          git add README.md register.json feed.xml history witness rings
           git diff --staged --quiet || git commit -m "register: rebuild from the public API; history: archive"
           git push
+      - name: Every closed month has its rings, and every ring rebuilds
+        run: python3 scripts/close_month.py --check
