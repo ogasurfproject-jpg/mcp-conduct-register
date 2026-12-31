@@ -12470,6 +12470,108 @@
         "that the operator published this card: it carried no signature, so these bytes are attributable to this gate's observation alone and the operator can repudiate them (an unsigned card is permitted and is not a failure)"
       ],
       "record_url": "https://gate.horizonshield.dev/record/99a4c600e54bde414ed473425865bdb3443073a5780e43e0f5ae2a90e39c8ccf"
+    },
+    {
+      "at": "2026-12-31T18:00:49.595Z",
+      "status": "verified",
+      "reachable": true,
+      "record_sha256": "e646f57460dfb8f55b3b7a9e3c8212822297ba5fea0ca5d73479a60048f4fb87",
+      "consent_source": "operator_list",
+      "conditions": {
+        "mcp_endpoint": {
+          "pass": true,
+          "measured": true,
+          "transport": false,
+          "reason": "MCP endpoint responds to initialize and tools/list"
+        },
+        "agent_card": {
+          "pass": true,
+          "measured": true,
+          "transport": false,
+          "reason": "agent-card published and well-formed"
+        },
+        "compensation_disclosure": {
+          "pass": true,
+          "measured": true,
+          "transport": false,
+          "reason": "compensation structure declared"
+        },
+        "determinism": {
+          "pass": true,
+          "measured": true,
+          "transport": false,
+          "reason": "identical input returned identical output across 2 runs"
+        }
+      },
+      "surface": {
+        "complete": true,
+        "pages_followed": 1,
+        "names_hash": "ecc8aebb531bb105",
+        "manifest_hash": "ebcaa5d560b35b41",
+        "manifest_sha256": "ebcaa5d560b35b41678e336f60d9c89cbc2e98192d5258d503c451e5247373cb",
+        "server_info_hash": "340b06fec8b6b6df",
+        "tool_hashes": {
+          "draft_broadcast": "0f1af6bd52a0fc6d",
+          "intake_estimate": "13c611d77f8d7487",
+          "route_request": "36f21451fa255ff9",
+          "run_full_audit": "13a3fb74d1c6a682",
+          "scan_tactics": "affbf67594678269"
+        },
+        "extras_covers": [
+          "annotations",
+          "_meta",
+          "outputSchema",
+          "title"
+        ],
+        "extras_manifest_hash": "9678da262932d2d8",
+        "extras_hashes": {
+          "draft_broadcast": "5783a7f5c2923ea0",
+          "intake_estimate": "eb6cf41243d70bac",
+          "route_request": "d279383054748df9",
+          "run_full_audit": "2812c15423a7c908",
+          "scan_tactics": "74f1f7b7bfd1ba19"
+        },
+        "canonicalization": "rfc8785-jcs",
+        "unsafe_integer_scan": "clean"
+      },
+      "absence_vs_failure": {
+        "measured": true,
+        "tools_measured": 5,
+        "discriminating": 5,
+        "cannot_distinguish_pct": 0
+      },
+      "fingerprint": "verified|agent_card=1,compensation_disclosure=1,determinism=1,mcp_endpoint=1",
+      "coordinate_derivation": {
+        "derived": true,
+        "window_id": "w2974",
+        "salt_commitment": "7e9dc63b3d7acaa29769a995c857c9ff05d70d787de4218b12d2ba02376cfbde",
+        "salt_created_at": "2026-12-24T18:00:06.460Z",
+        "beacon": {
+          "height": 982489,
+          "block_hash": "000000000000000000018719805be609cb428c75251928bbf9a3edeaa3c798ae",
+          "block_time": "2026-12-31T17:13:07.000Z"
+        },
+        "day_in_window": 6,
+        "tool_set_sha256": "563142d2b9ba60dbeb21de1b53775ed3cc7462e96a2884efc6e4174d413f3a64",
+        "tool_count": 5,
+        "fallback": null,
+        "reason_code": null,
+        "why": null
+      },
+      "establishes": [
+        "at 2026-12-31T18:00:49.595Z this gate (commit 125c1c637472, version 0.4.27) measured https://web.horizonshield.dev/mcp and recorded status verified",
+        "conditions passed: agent_card, compensation_disclosure, determinism, mcp_endpoint; conditions failed: none",
+        "every hash in this record recomputes from the bytes it names, and record_sha256 recomputes from this record with record_sha256 and recompute_note removed",
+        "the measurement instant and the tool measured were derived from a committed salt and a Bitcoin block the subject did not choose (coordinate_derivation)"
+      ],
+      "does_not_establish": [
+        "correctness of any price, figure or answer the server returns",
+        "truth of the compensation declaration; only its presence and shape are measured",
+        "quality, competence or fitness of the operator or the service",
+        "behaviour at instants not measured or from vantages this gate did not use",
+        "that the operator published this card: it carried no signature, so these bytes are attributable to this gate's observation alone and the operator can repudiate them (an unsigned card is permitted and is not a failure)"
+      ],
+      "record_url": "https://gate.horizonshield.dev/record/e646f57460dfb8f55b3b7a9e3c8212822297ba5fea0ca5d73479a60048f4fb87"
     }
   ],
   "archive": {
@@ -12477,7 +12579,7 @@
     "source": "https://gate.horizonshield.dev/history?endpoint=https%3A%2F%2Fweb.horizonshield.dev%2Fmcp",
     "rule": "append-only union of every export seen, keyed by record_sha256; nothing is removed",
     "gate_retention_at_last_fetch": 400,
-    "last_fetch_at": "2026-12-30T23:57:32Z",
-    "count": 142
+    "last_fetch_at": "2026-12-31T23:51:45Z",
+    "count": 143
   }
 }
