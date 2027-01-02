@@ -1045,6 +1045,79 @@
         "that the operator published this card: it carried no signature, so these bytes are attributable to this gate's observation alone and the operator can repudiate them (an unsigned card is permitted and is not a failure)"
       ],
       "record_url": "https://gate.horizonshield.dev/record/821857dc1c4b621fbda80285a86d3c5e446797fbcec0637e50a5479c403006c0"
+    },
+    {
+      "at": "2027-01-01T18:00:40.437Z",
+      "status": "held",
+      "reachable": false,
+      "record_sha256": "e8c2a6d9dded8907516562f962df4ca44200e9e92b58eaf5b75fa9806bdfab22",
+      "consent_source": "none",
+      "conditions": {
+        "mcp_endpoint": {
+          "pass": false,
+          "measured": true,
+          "transport": true,
+          "reason": "initialize failed: http 522"
+        },
+        "agent_card": {
+          "pass": false,
+          "measured": true,
+          "transport": true,
+          "reason": "agent-card not reachable (http 522)"
+        },
+        "compensation_disclosure": {
+          "pass": false,
+          "measured": true,
+          "transport": false,
+          "reason": "no agent-card, cannot read compensation"
+        },
+        "determinism": {
+          "pass": false,
+          "measured": false,
+          "transport": false,
+          "reason": "not measured: measuring determinism requires calling one of your tools, and this gate does not call tools on a server without the owner's consent. The first tool listed may be destructive. To have this condition measured, publish /.well-known/mcp-conduct.json on the origin with {\"allow_tool_call\": true}; a request field alone is not proof of ownership."
+        }
+      },
+      "surface": null,
+      "absence_vs_failure": {
+        "measured": false,
+        "tools_measured": null,
+        "discriminating": null,
+        "cannot_distinguish_pct": null
+      },
+      "fingerprint": "held|agent_card=0,compensation_disclosure=0,determinism=0,mcp_endpoint=0",
+      "coordinate_derivation": {
+        "derived": true,
+        "window_id": "w2974",
+        "salt_commitment": "7e9dc63b3d7acaa29769a995c857c9ff05d70d787de4218b12d2ba02376cfbde",
+        "salt_created_at": "2026-12-24T18:00:06.460Z",
+        "beacon": {
+          "height": 982489,
+          "block_hash": "000000000000000000018719805be609cb428c75251928bbf9a3edeaa3c798ae",
+          "block_time": "2026-12-31T17:13:07.000Z"
+        },
+        "day_in_window": 1,
+        "tool_set_sha256": null,
+        "tool_count": 0,
+        "fallback": null,
+        "reason_code": null,
+        "why": null
+      },
+      "establishes": [
+        "at 2027-01-01T18:00:40.437Z this gate (commit 125c1c637472, version 0.4.27) measured https://llms-generator.agentdiet.dev/mcp and recorded status held",
+        "conditions passed: none; conditions failed: compensation_disclosure",
+        "every hash in this record recomputes from the bytes it names, and record_sha256 recomputes from this record with record_sha256 and recompute_note removed",
+        "the measurement instant and the tool measured were derived from a committed salt and a Bitcoin block the subject did not choose (coordinate_derivation)"
+      ],
+      "does_not_establish": [
+        "correctness of any price, figure or answer the server returns",
+        "truth of the compensation declaration; only its presence and shape are measured",
+        "quality, competence or fitness of the operator or the service",
+        "behaviour at instants not measured or from vantages this gate did not use",
+        "conditions not measured on this instant: determinism (unmeasured is not failed)",
+        "anything about the target for conditions the gate's own transport failed on: agent_card, mcp_endpoint"
+      ],
+      "record_url": "https://gate.horizonshield.dev/record/e8c2a6d9dded8907516562f962df4ca44200e9e92b58eaf5b75fa9806bdfab22"
     }
   ],
   "archive": {
@@ -1052,7 +1125,7 @@
     "source": "https://gate.horizonshield.dev/history?endpoint=https%3A%2F%2Fllms-generator.agentdiet.dev%2Fmcp",
     "rule": "append-only union of every export seen, keyed by record_sha256; nothing is removed",
     "gate_retention_at_last_fetch": 400,
-    "last_fetch_at": "2026-12-25T23:09:58Z",
-    "count": 11
+    "last_fetch_at": "2027-01-02T00:03:02Z",
+    "count": 12
   }
 }
